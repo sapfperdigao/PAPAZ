@@ -41,7 +41,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 1002
       }
-    ]
+    ],
+    "latitude": 38.760503,
+    "longitude": -9.187749
   },
   {
     "name": "Cervejaria Trindade",
@@ -61,7 +63,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 7,
         "max_score": 5
       }
-    ]
+    ],
+    "latitude": 38.712445,
+    "longitude": -9.142412
   },
   {
     "name": "Omakase WA",
@@ -77,7 +81,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 10,
         "review_count": 86
       }
-    ]
+    ],
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Natraj Tandoori",
@@ -92,7 +98,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 8.6,
         "max_score": 5
       }
-    ]
+    ],
+    "latitude": 38.71976,
+    "longitude": -9.157538
   },
   {
     "name": "Potzalia / RePotzalia",
@@ -115,7 +123,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "editorial": {
       "pressMentions": 1
-    }
+    },
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Gambrinus",
@@ -135,7 +145,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 8.8,
         "max_score": 5
       }
-    ]
+    ],
+    "latitude": 38.715302,
+    "longitude": -9.139776
   },
   {
     "name": "Kungfu Noodles",
@@ -151,7 +163,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 10,
         "review_count": 574
       }
-    ]
+    ],
+    "latitude": 38.72904,
+    "longitude": -9.145976
   },
   {
     "name": "Delphi Cheesesteak",
@@ -170,7 +184,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "editorial": {
       "best101": true
-    }
+    },
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Essencial",
@@ -181,7 +197,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "country": "Portugal",
     "editorial": {
       "best101": true
-    }
+    },
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Sushisaito",
@@ -192,7 +210,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "country": "Portugal",
     "editorial": {
       "pressMentions": 1
-    }
+    },
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Cortesia",
@@ -213,7 +233,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 6.8,
         "max_score": 5
       }
-    ]
+    ],
+    "latitude": 38.719138,
+    "longitude": -9.165771
   },
   {
     "name": "JNcQUOI Avenida",
@@ -230,7 +252,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 10,
         "review_count": 3563
       }
-    ]
+    ],
+    "latitude": 38.719235,
+    "longitude": -9.144013
   },
   {
     "name": "O Nobre",
@@ -254,7 +278,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "editorial": {
       "best101": true
-    }
+    },
+    "latitude": 38.743379,
+    "longitude": -9.144191
   },
   {
     "name": "Solar dos Presuntos",
@@ -276,7 +302,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 8.8,
         "max_score": 5
       }
-    ]
+    ],
+    "latitude": 38.717744,
+    "longitude": -9.141728
   },
   {
     "name": "Pap'Açorda",
@@ -296,7 +324,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 7.4,
         "max_score": 5
       }
-    ]
+    ],
+    "latitude": 38.706737,
+    "longitude": -9.146061
   },
   {
     "name": "Imperial de Campo de Ourique",
@@ -312,7 +342,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 75
       }
-    ]
+    ],
+    "latitude": 38.719144,
+    "longitude": -9.168273
   },
   {
     "name": "Fismuler",
@@ -328,7 +360,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 8.8,
         "max_score": 5
       }
-    ]
+    ],
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Turvo",
@@ -343,7 +377,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 9.4,
         "max_score": 5
       }
-    ]
+    ],
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Quack Shack",
@@ -358,7 +394,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 10,
         "max_score": 5
       }
-    ]
+    ],
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Fogo by Alexandre Silva",
@@ -381,7 +419,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "editorial": {
       "best101": true
-    }
+    },
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Libertà Kitchen",
@@ -412,7 +452,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "editorial": {
       "timeOut": true,
       "pressMentions": 1
-    }
+    },
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Soya Noodle Bar",
@@ -420,7 +462,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Saldanha",
     "city": "Lisbon",
     "region": "lisbon-city",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.698302,
+    "longitude": -9.422083
   },
   {
     "name": "Teimar",
@@ -443,7 +487,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "editorial": {
       "best101": true
-    }
+    },
+    "latitude": 38.718292,
+    "longitude": -9.165953
   },
   {
     "name": "Alfredo",
@@ -461,7 +507,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "editorial": {
       "pressMentions": 1
-    }
+    },
+    "latitude": 38.733752,
+    "longitude": -9.131191
   },
   {
     "name": "Jaguar (Tasco)",
@@ -477,7 +525,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 125
       }
-    ]
+    ],
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Gohan",
@@ -494,7 +544,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 23
       }
-    ]
+    ],
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Paloma Negra",
@@ -511,7 +563,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 3
       }
-    ]
+    ],
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Restaurante Cerqueira",
@@ -531,7 +585,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "editorial": {
       "best101": true,
       "pressMentions": 1
-    }
+    },
+    "latitude": 38.715843,
+    "longitude": -9.138537
   },
   {
     "name": "Sabores do Sichuan",
@@ -546,7 +602,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 9,
         "max_score": 5
       }
-    ]
+    ],
+    "latitude": 38.743232,
+    "longitude": -9.139645
   },
   {
     "name": "Canalha",
@@ -571,7 +629,9 @@ export const lisbonSeed: SeedRestaurant[] = [
       "inMichelinGuide": true,
       "repsolSoles": 1,
       "best101": true
-    }
+    },
+    "latitude": 38.697397,
+    "longitude": -9.193712
   },
   {
     "name": "Polémico",
@@ -583,7 +643,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "editorial": {
       "timeOut": true,
       "pressMentions": 1
-    }
+    },
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Vida de Tasca",
@@ -599,7 +661,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 6
       }
-    ]
+    ],
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Sophia Pizzoteca",
@@ -615,7 +679,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 10,
         "review_count": 206
       }
-    ]
+    ],
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Sihi Mama Dumplings",
@@ -632,7 +698,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 10
       }
-    ]
+    ],
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Lá Joya Cantina",
@@ -647,7 +715,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 7,
         "max_score": 5
       }
-    ]
+    ],
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Kureiji Izakaya",
@@ -662,7 +732,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 9.5,
         "max_score": 10
       }
-    ]
+    ],
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Galeto",
@@ -678,7 +750,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 713
       }
-    ]
+    ],
+    "latitude": 38.735717,
+    "longitude": -9.144929
   },
   {
     "name": "Sky City Sichuan",
@@ -686,7 +760,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Areeiro",
     "city": "Lisbon",
     "region": "lisbon-city",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Bairro do Avillez",
@@ -712,7 +788,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 8.4,
         "max_score": 5
       }
-    ]
+    ],
+    "latitude": 38.712253,
+    "longitude": -9.142344
   },
   {
     "name": "Santa Joana",
@@ -735,7 +813,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "editorial": {
       "inMichelinGuide": true
-    }
+    },
+    "latitude": 38.725562,
+    "longitude": -9.14726
   },
   {
     "name": "O Galito",
@@ -751,7 +831,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 146
       }
-    ]
+    ],
+    "latitude": 38.757657,
+    "longitude": -9.186602
   },
   {
     "name": "Cervejaria Sem Vergonha",
@@ -767,7 +849,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 10,
         "review_count": 1685
       }
-    ]
+    ],
+    "latitude": 38.717705,
+    "longitude": -9.156818
   },
   {
     "name": "As Parreiras",
@@ -782,7 +866,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 9.2,
         "max_score": 5
       }
-    ]
+    ],
+    "latitude": 38.760538,
+    "longitude": -9.18931
   },
   {
     "name": "Restaurante A Gina",
@@ -798,7 +884,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 4297
       }
-    ]
+    ],
+    "latitude": 38.7185,
+    "longitude": -9.146794
   },
   {
     "name": "Retasco",
@@ -814,7 +902,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 1130
       }
-    ]
+    ],
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Marítima de Xabregas",
@@ -835,7 +925,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 7.8,
         "max_score": 5
       }
-    ]
+    ],
+    "latitude": 38.726623,
+    "longitude": -9.110578
   },
   {
     "name": "Ryōshi",
@@ -854,7 +946,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "editorial": {
       "best101": true
-    }
+    },
+    "latitude": 38.708884,
+    "longitude": -9.149365
   },
   {
     "name": "Kau Pastrami House",
@@ -862,7 +956,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Saldanha",
     "city": "Lisbon",
     "region": "lisbon-city",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Snob",
@@ -880,7 +976,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "editorial": {
       "best101": true
-    }
+    },
+    "latitude": 38.717447,
+    "longitude": -9.156639
   },
   {
     "name": "Pils",
@@ -895,7 +993,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 8.8,
         "max_score": 5
       }
-    ]
+    ],
+    "latitude": 38.725901,
+    "longitude": -9.146209
   },
   {
     "name": "Uma (Marisqueira Uma)",
@@ -911,7 +1011,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 3200
       }
-    ]
+    ],
+    "latitude": 38.712028,
+    "longitude": -9.138718
   },
   {
     "name": "Tasca Abaladiça",
@@ -927,7 +1029,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 65
       }
-    ]
+    ],
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Bica do Sapato",
@@ -947,7 +1051,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 8.4,
         "max_score": 5
       }
-    ]
+    ],
+    "latitude": 38.714087,
+    "longitude": -9.121248
   },
   {
     "name": "Duna Kebab",
@@ -955,7 +1061,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Saldanha",
     "city": "Lisbon",
     "region": "lisbon-city",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Barbela C.P.M.",
@@ -971,7 +1079,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 9.6,
         "max_score": 10
       }
-    ]
+    ],
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Fófó grelhados",
@@ -988,7 +1098,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 674
       }
-    ]
+    ],
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Lucimar",
@@ -1007,7 +1119,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "editorial": {
       "timeOut": true
-    }
+    },
+    "latitude": 38.743048,
+    "longitude": -9.155837
   },
   {
     "name": "A Galé dos Manos",
@@ -1027,7 +1141,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 8.8,
         "max_score": 5
       }
-    ]
+    ],
+    "latitude": 38.743108,
+    "longitude": -9.199461
   },
   {
     "name": "Dom Leitão",
@@ -1043,7 +1159,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 8.2,
         "max_score": 5
       }
-    ]
+    ],
+    "latitude": 38.737133,
+    "longitude": -9.204995
   },
   {
     "name": "Tonga",
@@ -1059,7 +1177,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 7,
         "max_score": 5
       }
-    ]
+    ],
+    "latitude": 38.752278,
+    "longitude": -9.196944
   },
   {
     "name": "Magano",
@@ -1075,7 +1195,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 829
       }
-    ]
+    ],
+    "latitude": 38.717088,
+    "longitude": -9.165442
   },
   {
     "name": "Gancho",
@@ -1094,7 +1216,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "editorial": {
       "best101": true,
       "timeOut": true
-    }
+    },
+    "latitude": 38.75343,
+    "longitude": -9.39507
   },
   {
     "name": "Coelho da Rocha",
@@ -1114,7 +1238,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 8.6,
         "max_score": 5
       }
-    ]
+    ],
+    "latitude": 38.716552,
+    "longitude": -9.162616
   },
   {
     "name": "Tinto e Brasa",
@@ -1144,7 +1270,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "editorial": {
       "timeOut": true
-    }
+    },
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Belmiro",
@@ -1167,7 +1295,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 43
       }
-    ]
+    ],
+    "latitude": 38.793871,
+    "longitude": -9.234113
   },
   {
     "name": "Do Beco padaria e brunch",
@@ -1183,7 +1313,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 1075
       }
-    ]
+    ],
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Browers Beato",
@@ -1206,7 +1338,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 21
       }
-    ]
+    ],
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "O Lâmina",
@@ -1225,7 +1359,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "editorial": {
       "pressMentions": 2
-    }
+    },
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Gunpowder",
@@ -1246,7 +1382,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 9.2,
         "max_score": 5
       }
-    ]
+    ],
+    "latitude": 38.74093,
+    "longitude": -9.284673
   },
   {
     "name": "Pinóquio",
@@ -1266,7 +1404,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 8.6,
         "max_score": 5
       }
-    ]
+    ],
+    "latitude": 38.715459,
+    "longitude": -9.14074
   },
   {
     "name": "Da Noi",
@@ -1274,7 +1414,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Lapa",
     "city": "Lisbon",
     "region": "lisbon-city",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.7088,
+    "longitude": -9.156144
   },
   {
     "name": "Copo Largo",
@@ -1294,7 +1436,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "editorial": {
       "pressMentions": 1
-    }
+    },
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Boteco Arandu",
@@ -1302,7 +1446,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Entrecampos",
     "city": "Lisbon",
     "region": "lisbon-city",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Palms Pizzeria",
@@ -1314,7 +1460,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "dish_notes": "NY slice",
     "editorial": {
       "timeOut": true
-    }
+    },
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Maria Peixeira",
@@ -1334,7 +1482,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 9.2,
         "max_score": 5
       }
-    ]
+    ],
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "L-Meat by Maria Peixeira",
@@ -1351,7 +1501,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 10,
         "review_count": 1252
       }
-    ]
+    ],
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "A Carvoaria",
@@ -1368,7 +1520,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 850
       }
-    ]
+    ],
+    "latitude": 38.72316,
+    "longitude": -9.132613
   },
   {
     "name": "Taberna do Quelha",
@@ -1384,7 +1538,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 9,
         "max_score": 5
       }
-    ]
+    ],
+    "latitude": 38.734077,
+    "longitude": -9.147832
   },
   {
     "name": "Maruoko",
@@ -1393,7 +1549,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "city": "Lisbon",
     "region": "lisbon-city",
     "country": "Portugal",
-    "dish_notes": "okonomiyaki"
+    "dish_notes": "okonomiyaki",
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Asitique",
@@ -1412,7 +1570,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "editorial": {
       "timeOut": true
-    }
+    },
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Regabofe",
@@ -1420,7 +1580,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "São Sebastião",
     "city": "Lisbon",
     "region": "lisbon-city",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Kerala",
@@ -1439,7 +1601,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "editorial": {
       "timeOut": true
-    }
+    },
+    "latitude": 38.727447,
+    "longitude": -9.136674
   },
   {
     "name": "Ramen Joe",
@@ -1458,7 +1622,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "editorial": {
       "timeOut": true
-    }
+    },
+    "latitude": 38.728868,
+    "longitude": -9.14459
   },
   {
     "name": "Mitsu",
@@ -1477,7 +1643,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "editorial": {
       "best101": true
-    }
+    },
+    "latitude": 38.729082,
+    "longitude": -9.147088
   },
   {
     "name": "Faminto",
@@ -1493,7 +1661,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 8.8,
         "max_score": 10
       }
-    ]
+    ],
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Vá-Vá Cervejaria",
@@ -1508,7 +1678,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 6,
         "max_score": 5
       }
-    ]
+    ],
+    "latitude": 38.749529,
+    "longitude": -9.142551
   },
   {
     "name": "Mammarua",
@@ -1517,7 +1689,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "city": "Lisbon",
     "region": "lisbon-city",
     "country": "Portugal",
-    "dish_notes": "Sardinian"
+    "dish_notes": "Sardinian",
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Petisco Saloio",
@@ -1536,7 +1710,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "editorial": {
       "timeOut": true
-    }
+    },
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Grenache",
@@ -1555,7 +1731,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "editorial": {
       "michelinStars": 1
-    }
+    },
+    "latitude": 38.712436,
+    "longitude": -9.131601
   },
   {
     "name": "Alpendre",
@@ -1580,7 +1758,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "editorial": {
       "pressMentions": 1
-    }
+    },
+    "latitude": 38.965074,
+    "longitude": -9.374592
   },
   {
     "name": "Iru (IRÚ) Omakase",
@@ -1589,7 +1769,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "city": "Lisbon",
     "region": "lisbon-city",
     "country": "Portugal",
-    "dish_notes": "omakase"
+    "dish_notes": "omakase",
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Ueno Omakase",
@@ -1605,7 +1787,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "score": 9.7,
         "max_score": 10
       }
-    ]
+    ],
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Katsu Asian Bistro",
@@ -1622,7 +1806,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 1600
       }
-    ]
+    ],
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Yokocho",
@@ -1639,7 +1825,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 10,
         "review_count": 22
       }
-    ]
+    ],
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Scusa",
@@ -1656,7 +1844,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 10,
         "review_count": 1800
       }
-    ]
+    ],
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Cantinho da Ameixoeira",
@@ -1675,7 +1865,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "editorial": {
       "timeOut": true
-    }
+    },
+    "latitude": 38.783959,
+    "longitude": -9.157451
   },
   {
     "name": "Pateo 13",
@@ -1697,7 +1889,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 1540
       }
-    ]
+    ],
+    "latitude": 38.711711,
+    "longitude": -9.127736
   },
   {
     "name": "ÀCosta by Olivier",
@@ -1714,7 +1908,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 775
       }
-    ]
+    ],
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Cantina Hindu",
@@ -1731,7 +1927,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 71
       }
-    ]
+    ],
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Tomorrow at 9",
@@ -1753,7 +1951,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 18
       }
-    ]
+    ],
+    "latitude": 38.730085,
+    "longitude": -9.148511
   },
   {
     "name": "Mourense",
@@ -1770,7 +1970,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 14
       }
-    ]
+    ],
+    "latitude": 38.746533,
+    "longitude": -9.167986
   },
   {
     "name": "Tasquinha de Benfica",
@@ -1795,7 +1997,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "editorial": {
       "pressMentions": 1
-    }
+    },
+    "latitude": 38.751574,
+    "longitude": -9.20618
   },
   {
     "name": "Nepal (unresolved)",
@@ -1803,7 +2007,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Lisboa",
     "city": "Lisbon",
     "region": "lisbon-city",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.707751,
+    "longitude": -9.136592
   },
   {
     "name": "Casa Galega",
@@ -1811,7 +2017,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Paço de Arcos",
     "city": "Oeiras",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.692578,
+    "longitude": -9.312308
   },
   {
     "name": "Blitz Costa Pizza",
@@ -1831,7 +2039,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "editorial": {
       "timeOut": true,
       "pressMentions": 1
-    }
+    },
+    "latitude": 38.68313,
+    "longitude": -9.15763
   },
   {
     "name": "Relento",
@@ -1847,7 +2057,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 455
       }
-    ]
+    ],
+    "latitude": 38.699534,
+    "longitude": -9.229691
   },
   {
     "name": "Damasqino",
@@ -1869,7 +2081,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 77
       }
-    ]
+    ],
+    "latitude": 38.676455,
+    "longitude": -9.170463
   },
   {
     "name": "Bogotá (Cervejaria Bogotá)",
@@ -1891,7 +2105,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 24
       }
-    ]
+    ],
+    "latitude": 38.758959,
+    "longitude": -9.236523
   },
   {
     "name": "O Pescador (Lagamecas)",
@@ -1899,7 +2115,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Lagameças",
     "city": "Palmela",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.569601,
+    "longitude": -8.901165
   },
   {
     "name": "Honor Sushi",
@@ -1908,7 +2126,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "city": "Almada",
     "region": "portugal-other",
     "country": "Portugal",
-    "dish_notes": "sushi"
+    "dish_notes": "sushi",
+    "latitude": 38.614568,
+    "longitude": -9.19092
   },
   {
     "name": "Churrasco da Amoreirinha",
@@ -1916,7 +2136,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Santo Estêvão, Benavente",
     "city": "Santarém",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 39.236364,
+    "longitude": -8.686708
   },
   {
     "name": "Tasca do Toninho",
@@ -1924,7 +2146,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Setúbal",
     "city": "Setúbal",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.524178,
+    "longitude": -8.893234
   },
   {
     "name": "Kappo",
@@ -1952,7 +2176,9 @@ export const lisbonSeed: SeedRestaurant[] = [
       "inMichelinGuide": true,
       "repsolSoles": 1,
       "pressMentions": 2
-    }
+    },
+    "latitude": 38.696892,
+    "longitude": -9.420449
   },
   {
     "name": "Tasquinha da Costa",
@@ -1961,7 +2187,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "city": "Almada",
     "region": "portugal-other",
     "country": "Portugal",
-    "dish_notes": "peixe"
+    "dish_notes": "peixe",
+    "latitude": 38.68313,
+    "longitude": -9.15763
   },
   {
     "name": "Kau Barbecue",
@@ -1982,7 +2210,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "editorial": {
       "timeOut": true,
       "pressMentions": 4
-    }
+    },
+    "latitude": 38.936978,
+    "longitude": -9.328237
   },
   {
     "name": "Velho Lídia",
@@ -1990,7 +2220,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Setúbal",
     "city": "Setúbal",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.522363,
+    "longitude": -8.815328
   },
   {
     "name": "Casa Piano",
@@ -2019,7 +2251,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 10,
         "review_count": 455
       }
-    ]
+    ],
+    "latitude": 40.472364,
+    "longitude": -7.972563
   },
   {
     "name": "Genoma Sushi",
@@ -2028,7 +2262,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "city": "Cascais",
     "region": "portugal-other",
     "country": "Portugal",
-    "dish_notes": "sushi"
+    "dish_notes": "sushi",
+    "latitude": 38.696892,
+    "longitude": -9.420449
   },
   {
     "name": "3 Marmelos",
@@ -2036,7 +2272,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Évora",
     "city": "Évora",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.560578,
+    "longitude": -7.470756
   },
   {
     "name": "Taberna Lura",
@@ -2044,7 +2282,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Baião",
     "city": "Porto",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 41.15022,
+    "longitude": -8.61035
   },
   {
     "name": "Pensão Borges",
@@ -2066,7 +2306,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 376
       }
-    ]
+    ],
+    "latitude": 41.15022,
+    "longitude": -8.61035
   },
   {
     "name": "Tasquinha do Fumo",
@@ -2074,7 +2316,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Baião",
     "city": "Porto",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 41.175712,
+    "longitude": -8.056992
   },
   {
     "name": "Manjar do Marquês",
@@ -2083,7 +2327,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "city": "Pombal",
     "region": "portugal-other",
     "country": "Portugal",
-    "dish_notes": "arroz de pato"
+    "dish_notes": "arroz de pato",
+    "latitude": 37.194553,
+    "longitude": -7.415997
   },
   {
     "name": "Casa Espresso",
@@ -2092,7 +2338,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "city": "Porto",
     "region": "portugal-other",
     "country": "Portugal",
-    "dish_notes": "sandes de rojão"
+    "dish_notes": "sandes de rojão",
+    "latitude": 41.15022,
+    "longitude": -8.61035
   },
   {
     "name": "Garagem 33",
@@ -2103,7 +2351,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "country": "Portugal",
     "editorial": {
       "pressMentions": 1
-    }
+    },
+    "latitude": 41.551058,
+    "longitude": -8.428004
   },
   {
     "name": "Ninho",
@@ -2111,7 +2361,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Montijo",
     "city": "Montijo",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.706298,
+    "longitude": -8.923056
   },
   {
     "name": "Páteo Real",
@@ -2119,7 +2371,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Alter do Chão",
     "city": "Alter do Chão",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 39.198212,
+    "longitude": -7.657725
   },
   {
     "name": "Sabores do Campo",
@@ -2127,7 +2381,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Pegões",
     "city": "Montijo",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.706085,
+    "longitude": -8.974637
   },
   {
     "name": "A Casa do Pescador",
@@ -2135,7 +2391,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Montijo",
     "city": "Montijo",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.706085,
+    "longitude": -8.974637
   },
   {
     "name": "Girassol (Alcochete)",
@@ -2143,7 +2401,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Alcochete",
     "city": "Alcochete",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.75605,
+    "longitude": -8.960844
   },
   {
     "name": "Girassol (Sarilhos)",
@@ -2165,7 +2425,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 178
       }
-    ]
+    ],
+    "latitude": 38.6524,
+    "longitude": -8.993531
   },
   {
     "name": "Grelha da Barra",
@@ -2187,7 +2449,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 132
       }
-    ]
+    ],
+    "latitude": 38.68401,
+    "longitude": -9.320117
   },
   {
     "name": "Yuko",
@@ -2209,7 +2473,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 851
       }
-    ]
+    ],
+    "latitude": 41.176348,
+    "longitude": -8.585758
   },
   {
     "name": "Romeu e Julieta Hamburger",
@@ -2218,7 +2484,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "city": "Oeiras",
     "region": "portugal-other",
     "country": "Portugal",
-    "dish_notes": "hamburger"
+    "dish_notes": "hamburger",
+    "latitude": 38.692578,
+    "longitude": -9.312308
   },
   {
     "name": "Tasquinha do Bento",
@@ -2240,7 +2508,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 27
       }
-    ]
+    ],
+    "latitude": 38.835545,
+    "longitude": -9.352237
   },
   {
     "name": "Mato à Vista",
@@ -2249,7 +2519,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "city": "Albufeira",
     "region": "portugal-other",
     "country": "Portugal",
-    "dish_notes": "pratos de caça, feijoadas, cataplanas, peixe rei e peixe aranha frito"
+    "dish_notes": "pratos de caça, feijoadas, cataplanas, peixe rei e peixe aranha frito",
+    "latitude": 37.194405,
+    "longitude": -8.222387
   },
   {
     "name": "Restaurante Ramires",
@@ -2275,7 +2547,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "editorial": {
       "pressMentions": 1
-    }
+    },
+    "latitude": 37.12635,
+    "longitude": -8.299264
   },
   {
     "name": "O Landim",
@@ -2283,7 +2557,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Alcobaça",
     "city": "Alcobaça",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 39.55192,
+    "longitude": -8.97634
   },
   {
     "name": "Tia Isabel",
@@ -2291,7 +2567,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Braga",
     "city": "Braga",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 41.549464,
+    "longitude": -8.406134
   },
   {
     "name": "O Golfinho",
@@ -2299,7 +2577,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Barranco das Belharucas",
     "city": "Albufeira",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 37.091033,
+    "longitude": -8.183536
   },
   {
     "name": "Praia do Rey",
@@ -2307,7 +2587,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Charneca da Caparica",
     "city": "Almada",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.68313,
+    "longitude": -9.15763
   },
   {
     "name": "Parrilha Natural",
@@ -2316,7 +2598,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "city": "Algarve",
     "region": "portugal-other",
     "country": "Portugal",
-    "dish_notes": "Uruguayan parrilla"
+    "dish_notes": "Uruguayan parrilla",
+    "latitude": 37.244922,
+    "longitude": -8.195956
   },
   {
     "name": "Bovino (Quinta do Lago)",
@@ -2338,7 +2622,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 890
       }
-    ]
+    ],
+    "latitude": 37.032446,
+    "longitude": -8.022659
   },
   {
     "name": "Verde e Branco",
@@ -2354,7 +2640,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 130
       }
-    ]
+    ],
+    "latitude": 38.530008,
+    "longitude": -8.883522
   },
   {
     "name": "O Açude",
@@ -2362,7 +2650,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Coimbra",
     "city": "Coimbra",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 40.20761,
+    "longitude": -8.438188
   },
   {
     "name": "Sierra Tramontana",
@@ -2370,7 +2660,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Palma",
     "city": "Mallorca",
     "region": "abroad",
-    "country": "Spain"
+    "country": "Spain",
+    "latitude": 39.613432,
+    "longitude": 2.882919
   },
   {
     "name": "LPA",
@@ -2378,7 +2670,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Ayamonte",
     "city": "Ayamonte",
     "region": "abroad",
-    "country": "Spain"
+    "country": "Spain",
+    "latitude": 37.211568,
+    "longitude": -7.408918
   },
   {
     "name": "Meraqi",
@@ -2386,7 +2680,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Ayamonte",
     "city": "Ayamonte",
     "region": "abroad",
-    "country": "Spain"
+    "country": "Spain",
+    "latitude": 37.215797,
+    "longitude": -7.406017
   },
   {
     "name": "Mosteiro do Leitão",
@@ -2395,7 +2691,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "city": "Batalha",
     "region": "portugal-other",
     "country": "Portugal",
-    "dish_notes": "leitão"
+    "dish_notes": "leitão",
+    "latitude": 39.648681,
+    "longitude": -8.839186
   },
   {
     "name": "O Cruzamento",
@@ -2403,14 +2701,18 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Grândola",
     "city": "Grândola",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.207774,
+    "longitude": -8.561006
   },
   {
     "name": "Aldêa",
     "category": "other",
     "zone": "Cabanas",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.711087,
+    "longitude": -9.137122
   },
   {
     "name": "Punch",
@@ -2418,7 +2720,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Oeiras",
     "city": "Oeiras",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.695016,
+    "longitude": -9.30524
   },
   {
     "name": "Almina",
@@ -2426,7 +2730,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Cascais",
     "city": "Cascais",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.696892,
+    "longitude": -9.420449
   },
   {
     "name": "Zé Varunca",
@@ -2434,7 +2740,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Paço de Arcos",
     "city": "Oeiras",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.692578,
+    "longitude": -9.312308
   },
   {
     "name": "Intemporal",
@@ -2446,7 +2754,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "editorial": {
       "inMichelinGuide": true,
       "pressMentions": 9
-    }
+    },
+    "latitude": 38.692578,
+    "longitude": -9.312308
   },
   {
     "name": "Bodega Brava",
@@ -2454,7 +2764,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Cascais",
     "city": "Cascais",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.699432,
+    "longitude": -9.419772
   },
   {
     "name": "Srikaya",
@@ -2462,7 +2774,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Setúbal",
     "city": "Setúbal",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.524178,
+    "longitude": -8.893234
   },
   {
     "name": "Casa Ideal",
@@ -2470,7 +2784,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Trafaria",
     "city": "Almada",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.672918,
+    "longitude": -9.23331
   },
   {
     "name": "Restaurante Toninho",
@@ -2478,7 +2794,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Montijo",
     "city": "Montijo",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.706085,
+    "longitude": -8.974637
   },
   {
     "name": "Voraz",
@@ -2486,7 +2804,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Barreiro",
     "city": "Barreiro",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.634066,
+    "longitude": -9.047856
   },
   {
     "name": "Calma Calma",
@@ -2495,7 +2815,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "city": "Setúbal",
     "region": "portugal-other",
     "country": "Portugal",
-    "dish_notes": "Italian"
+    "dish_notes": "Italian",
+    "latitude": 38.140795,
+    "longitude": -8.689156
   },
   {
     "name": "Mar Azul 2",
@@ -2504,7 +2826,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "city": "Setúbal",
     "region": "portugal-other",
     "country": "Portugal",
-    "dish_notes": "peixe"
+    "dish_notes": "peixe",
+    "latitude": 38.52548,
+    "longitude": -8.887089
   },
   {
     "name": "Delícia",
@@ -2513,7 +2837,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "city": "Setúbal",
     "region": "portugal-other",
     "country": "Portugal",
-    "dish_notes": "bitoque"
+    "dish_notes": "bitoque",
+    "latitude": 38.525223,
+    "longitude": -8.893875
   },
   {
     "name": "Chapa 7",
@@ -2521,7 +2847,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Santarém",
     "city": "Santarém",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 39.257745,
+    "longitude": -8.682203
   },
   {
     "name": "Atrevo",
@@ -2553,7 +2881,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "editorial": {
       "inMichelinGuide": true,
       "pressMentions": 2
-    }
+    },
+    "latitude": 41.15022,
+    "longitude": -8.61035
   },
   {
     "name": "Retiro do Capitanga",
@@ -2561,7 +2891,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Sintra",
     "city": "Sintra",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.835545,
+    "longitude": -9.352237
   },
   {
     "name": "Baco Coffee Lab",
@@ -2569,7 +2901,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Porto",
     "city": "Porto",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 41.153107,
+    "longitude": -8.624205
   },
   {
     "name": "O Cantinho do João",
@@ -2577,7 +2911,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Odivelas",
     "city": "Odivelas",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.790434,
+    "longitude": -9.179262
   },
   {
     "name": "Sushi Pearl",
@@ -2586,7 +2922,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "city": "Algarve",
     "region": "portugal-other",
     "country": "Portugal",
-    "dish_notes": "sushi"
+    "dish_notes": "sushi",
+    "latitude": 37.244922,
+    "longitude": -8.195956
   },
   {
     "name": "O Vitor (Póvoa de Lanhoso)",
@@ -2594,7 +2932,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Póvoa de Lanhoso",
     "city": "Póvoa de Lanhoso",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 41.575952,
+    "longitude": -8.269952
   },
   {
     "name": "O Típico da Bairrada",
@@ -2603,7 +2943,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "city": "Bairrada",
     "region": "portugal-other",
     "country": "Portugal",
-    "dish_notes": "leitão"
+    "dish_notes": "leitão",
+    "latitude": 39.572858,
+    "longitude": -8.362769
   },
   {
     "name": "Parreirinha de Algés",
@@ -2620,7 +2962,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 26
       }
-    ]
+    ],
+    "latitude": 38.692578,
+    "longitude": -9.312308
   },
   {
     "name": "Enigma dos Mariscos",
@@ -2640,7 +2984,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "editorial": {
       "pressMentions": 1
-    }
+    },
+    "latitude": 38.539139,
+    "longitude": -9.025645
   },
   {
     "name": "Deselegante",
@@ -2659,7 +3005,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "editorial": {
       "pressMentions": 3
-    }
+    },
+    "latitude": 39.234568,
+    "longitude": -8.684781
   },
   {
     "name": "Restaurante António",
@@ -2675,7 +3023,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 241
       }
-    ]
+    ],
+    "latitude": 41.186178,
+    "longitude": -8.613136
   },
   {
     "name": "Fava Tonka",
@@ -2697,7 +3047,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 10,
         "review_count": 600
       }
-    ]
+    ],
+    "latitude": 41.187603,
+    "longitude": -8.70151
   },
   {
     "name": "O Victor (Montijo)",
@@ -2720,7 +3072,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 158
       }
-    ]
+    ],
+    "latitude": 38.705876,
+    "longitude": -8.977667
   },
   {
     "name": "Os Martins",
@@ -2728,7 +3082,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Amadora",
     "city": "Amadora",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.766431,
+    "longitude": -9.231429
   },
   {
     "name": "Oficina dos Rissóis",
@@ -2754,7 +3110,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "editorial": {
       "pressMentions": 3
-    }
+    },
+    "latitude": 41.145768,
+    "longitude": -8.603379
   },
   {
     "name": "Tasquinha do Butes",
@@ -2773,7 +3131,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "editorial": {
       "pressMentions": 1
-    }
+    },
+    "latitude": 38.629095,
+    "longitude": -9.195595
   },
   {
     "name": "Marisqueira do Samouco",
@@ -2790,7 +3150,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 166
       }
-    ]
+    ],
+    "latitude": 38.720985,
+    "longitude": -9.004023
   },
   {
     "name": "Restaurante Tia Alice",
@@ -2807,7 +3169,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 329
       }
-    ]
+    ],
+    "latitude": 38.879125,
+    "longitude": -9.277411
   },
   {
     "name": "Restaurante Ti Silvina",
@@ -2823,7 +3187,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 36
       }
-    ]
+    ],
+    "latitude": 38.357834,
+    "longitude": -8.513782
   },
   {
     "name": "Pérola da Mourisca",
@@ -2845,7 +3211,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 754
       }
-    ]
+    ],
+    "latitude": 38.531689,
+    "longitude": -8.812077
   },
   {
     "name": "Constantino (Benfica do Ribatejo)",
@@ -2861,7 +3229,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 75
       }
-    ]
+    ],
+    "latitude": 39.209193,
+    "longitude": -8.629103
   },
   {
     "name": "Bugalho",
@@ -2883,7 +3253,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 45
       }
-    ]
+    ],
+    "latitude": 41.441691,
+    "longitude": -8.301592
   },
   {
     "name": "Canalha Comporta",
@@ -2891,7 +3263,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Comporta",
     "city": "Alcácer do Sal",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.372974,
+    "longitude": -8.51227
   },
   {
     "name": "O Farol",
@@ -2899,7 +3273,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Arrábida",
     "city": "Setúbal",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.476557,
+    "longitude": -8.984334
   },
   {
     "name": "Zé Manel dos Ossos",
@@ -2907,7 +3283,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Coimbra",
     "city": "Coimbra",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 40.207848,
+    "longitude": -8.430145
   },
   {
     "name": "Pear",
@@ -2915,7 +3293,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Faro",
     "city": "Faro",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 37.016294,
+    "longitude": -7.935182
   },
   {
     "name": "Capa Negra",
@@ -2924,7 +3304,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "city": "Porto",
     "region": "portugal-other",
     "country": "Portugal",
-    "dish_notes": "francesinha"
+    "dish_notes": "francesinha",
+    "latitude": 41.192877,
+    "longitude": -8.385481
   },
   {
     "name": "Parea",
@@ -2932,7 +3314,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Oeiras",
     "city": "Oeiras",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.703805,
+    "longitude": -9.284998
   },
   {
     "name": "Tasca do Isaías",
@@ -2954,7 +3338,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 949
       }
-    ]
+    ],
+    "latitude": 38.443693,
+    "longitude": -9.099627
   },
   {
     "name": "Costa Nossa",
@@ -2962,7 +3348,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Sesimbra",
     "city": "Sesimbra",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.443693,
+    "longitude": -9.099627
   },
   {
     "name": "O Rastilho",
@@ -2970,7 +3358,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Barcarena",
     "city": "Oeiras",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.692578,
+    "longitude": -9.312308
   },
   {
     "name": "Tia Rosa",
@@ -2978,7 +3368,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Melides",
     "city": "Grândola",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.181259,
+    "longitude": -8.728654
   },
   {
     "name": "Alcides",
@@ -3004,7 +3396,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "editorial": {
       "timeOut": true,
       "pressMentions": 1
-    }
+    },
+    "latitude": 37.741009,
+    "longitude": -25.668716
   },
   {
     "name": "Bom Pesqueiro",
@@ -3026,7 +3420,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 187
       }
-    ]
+    ],
+    "latitude": 37.808557,
+    "longitude": -25.473137
   },
   {
     "name": "Quinta dos Sabores",
@@ -3035,7 +3431,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "city": "Azores",
     "region": "portugal-other",
     "country": "Portugal",
-    "dish_notes": "dinner"
+    "dish_notes": "dinner",
+    "latitude": 37.791754,
+    "longitude": -25.583379
   },
   {
     "name": "Galego",
@@ -3051,7 +3449,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 1200
       }
-    ]
+    ],
+    "latitude": 38.593775,
+    "longitude": -28.651332
   },
   {
     "name": "Casa de Pasto o Amaral",
@@ -3059,7 +3459,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "São Miguel",
     "city": "Azores",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 37.82294,
+    "longitude": -25.431877
   },
   {
     "name": "Gastrónomo",
@@ -3067,7 +3469,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "São Miguel",
     "city": "Azores",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 37.7427,
+    "longitude": -25.65391
   },
   {
     "name": "Otaka",
@@ -3076,7 +3480,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "city": "Azores",
     "region": "portugal-other",
     "country": "Portugal",
-    "dish_notes": "Japanese/Peruvian"
+    "dish_notes": "Japanese/Peruvian",
+    "latitude": 37.740452,
+    "longitude": -25.668436
   },
   {
     "name": "Abel",
@@ -3084,7 +3490,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "São Miguel",
     "city": "Azores",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 37.848058,
+    "longitude": -25.197646
   },
   {
     "name": "Aliança",
@@ -3100,7 +3508,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 506
       }
-    ]
+    ],
+    "latitude": 37.739052,
+    "longitude": -25.669519
   },
   {
     "name": "Bar Caloura",
@@ -3109,7 +3519,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "city": "Azores",
     "region": "portugal-other",
     "country": "Portugal",
-    "dish_notes": "lapas"
+    "dish_notes": "lapas",
+    "latitude": 37.714127,
+    "longitude": -25.515567
   },
   {
     "name": "Saca Rolhas",
@@ -3117,7 +3529,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "São Miguel",
     "city": "Azores",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 37.749994,
+    "longitude": -25.715864
   },
   {
     "name": "Tua Madre",
@@ -3125,7 +3539,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Évora",
     "city": "Évora",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.570297,
+    "longitude": -7.90822
   },
   {
     "name": "Floresta (Caxias)",
@@ -3133,7 +3549,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Caxias",
     "city": "Oeiras",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.701419,
+    "longitude": -9.293052
   },
   {
     "name": "Rampa do Pragal",
@@ -3141,7 +3559,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Pragal",
     "city": "Almada",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.674968,
+    "longitude": -9.171392
   },
   {
     "name": "Austa",
@@ -3149,7 +3569,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Algarve",
     "city": "Algarve",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 37.244922,
+    "longitude": -8.195956
   },
   {
     "name": "Mezé",
@@ -3157,7 +3579,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Setúbal",
     "city": "Setúbal",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.524178,
+    "longitude": -8.893234
   },
   {
     "name": "Muchacho",
@@ -3173,7 +3597,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 78
       }
-    ]
+    ],
+    "latitude": 38.692578,
+    "longitude": -9.312308
   },
   {
     "name": "Taberna da Maré",
@@ -3181,7 +3607,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Portimão",
     "city": "Portimão",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 37.140142,
+    "longitude": -8.532894
   },
   {
     "name": "St. John",
@@ -3195,14 +3623,18 @@ export const lisbonSeed: SeedRestaurant[] = [
       "inMichelinGuide": true,
       "timeOut": true,
       "best101": true
-    }
+    },
+    "latitude": 51.520481,
+    "longitude": -0.101275
   },
   {
     "name": "Feito no Zambujal",
     "category": "other",
     "zone": "Zambujal",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 39.662165,
+    "longitude": -8.135352
   },
   {
     "name": "Restaurante Garrafeira Veneza",
@@ -3211,7 +3643,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "city": "Algarve",
     "region": "portugal-other",
     "country": "Portugal",
-    "dish_notes": "galinha cerejada"
+    "dish_notes": "galinha cerejada",
+    "latitude": 37.244922,
+    "longitude": -8.195956
   },
   {
     "name": "Tasca do Celso",
@@ -3219,7 +3653,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Vila Nova de Milfontes",
     "city": "Odemira",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 37.724455,
+    "longitude": -8.783408
   },
   {
     "name": "Lamelas",
@@ -3232,7 +3668,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "editorial": {
       "inMichelinGuide": true,
       "repsolSoles": 1
-    }
+    },
+    "latitude": 37.850208,
+    "longitude": -8.792274
   },
   {
     "name": "Restaurante Sul",
@@ -3248,7 +3686,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 287
       }
-    ]
+    ],
+    "latitude": 37.08298,
+    "longitude": -8.909611
   },
   {
     "name": "Trafaria na Brasa",
@@ -3256,7 +3696,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Trafaria",
     "city": "Almada",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.68313,
+    "longitude": -9.15763
   },
   {
     "name": "Soce",
@@ -3272,7 +3714,9 @@ export const lisbonSeed: SeedRestaurant[] = [
         "max_score": 5,
         "review_count": 59
       }
-    ]
+    ],
+    "latitude": 38.524377,
+    "longitude": -8.877935
   },
   {
     "name": "As Colunas",
@@ -3280,7 +3724,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Amadora",
     "city": "Amadora",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.758959,
+    "longitude": -9.236523
   },
   {
     "name": "Sala do Chef",
@@ -3288,7 +3734,9 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Montijo",
     "city": "Montijo",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 38.706085,
+    "longitude": -8.974637
   },
   {
     "name": "Casa do Lavrador",
@@ -3296,6 +3744,8 @@ export const lisbonSeed: SeedRestaurant[] = [
     "zone": "Baião",
     "city": "Baião",
     "region": "portugal-other",
-    "country": "Portugal"
+    "country": "Portugal",
+    "latitude": 41.161631,
+    "longitude": -8.035544
   }
 ];

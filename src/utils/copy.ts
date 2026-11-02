@@ -10,7 +10,7 @@ export function greeting(now: Date = new Date()): string {
 }
 
 export const COPY = {
-  tagline: 'Where to eat in Lisbon',
+  tagline: 'Where to eat next',
   searchPlaceholder: 'Search restaurants, zones…',
   statsNudge: 'Bookmark places you want to try, and log visits to build your guide.',
   sections: {
