@@ -8,7 +8,7 @@ import { newId } from '@/utils/id';
 // Bump whenever the seed content changes (new restaurants, or updated
 // ratings/editorial). An already-populated DB whose stored seed_version is
 // behind this value gets a one-time, non-destructive re-sync via syncSeedData.
-export const SEED_VERSION = 2;
+export const SEED_VERSION = 3;
 
 function seedZone(r: SeedRestaurant): string | undefined {
   return r.zone ?? r.city ?? undefined;
@@ -160,9 +160,10 @@ export async function syncSeedData(db: MesaDb): Promise<SyncResult> {
         .run();
     }
 
-    // Backfill geocoded coordinates onto rows that don't have them yet (location
-    // is seed-owned; only fill blanks so a user's manual coords aren't clobbered).
-    if (r.latitude != null && r.longitude != null && match.latitude == null) {
+    // Coordinates are seed-owned (no user flow sets them), so refresh them from
+    // the seed on every version bump — this is how geocoding improvements reach
+    // existing installs.
+    if (r.latitude != null && r.longitude != null) {
       db.update(restaurants)
         .set({ latitude: r.latitude, longitude: r.longitude })
         .where(eq(restaurants.id, match.id))

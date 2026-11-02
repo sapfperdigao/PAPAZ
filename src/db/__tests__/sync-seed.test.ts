@@ -65,7 +65,7 @@ describe('syncSeedData', () => {
     expect(repo.getVisits(db, id)).toHaveLength(1);
   });
 
-  it('backfills geocoded coordinates onto coord-less rows but keeps user-set coords', async () => {
+  it('refreshes seed coordinates onto matched rows (coords are seed-owned)', async () => {
     const { db } = makeTestDb();
     const now = new Date().toISOString();
     const withCoords = lisbonSeed.filter((r) => r.latitude != null && r.longitude != null);
@@ -76,7 +76,7 @@ describe('syncSeedData', () => {
     db.insert(restaurants)
       .values({ id: 'row-a', name: a.name, category: a.category, zone: a.zone ?? a.city ?? undefined, created_at: now })
       .run();
-    // Row B: matches a seed entry but already has USER-set coordinates.
+    // Row B: matches a seed entry but has STALE coordinates from an earlier seed.
     db.insert(restaurants)
       .values({ id: 'row-b', name: b.name, category: b.category, zone: b.zone ?? b.city ?? undefined, latitude: 1.23, longitude: 4.56, created_at: now })
       .run();
@@ -84,12 +84,14 @@ describe('syncSeedData', () => {
     db.run(sql`INSERT OR REPLACE INTO app_meta (key, value) VALUES ('seed_version', '0')`);
     await syncSeedData(db);
 
+    // Both rows carry the seed's (refined) coordinates — no user path sets coords,
+    // so the seed is authoritative.
     const rowA = repo.getRestaurant(db, 'row-a')!;
     expect(rowA.latitude).toBeCloseTo(a.latitude!, 5);
     expect(rowA.longitude).toBeCloseTo(a.longitude!, 5);
 
     const rowB = repo.getRestaurant(db, 'row-b')!;
-    expect(rowB.latitude).toBe(1.23);
-    expect(rowB.longitude).toBe(4.56);
+    expect(rowB.latitude).toBeCloseTo(b.latitude!, 5);
+    expect(rowB.longitude).toBeCloseTo(b.longitude!, 5);
   });
 });
