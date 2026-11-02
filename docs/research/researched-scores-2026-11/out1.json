@@ -1,0 +1,201 @@
+[
+  {
+    "name": "Essencial",
+    "found": true,
+    "google": {"score": 4.7, "count": 665},
+    "tripadvisor": {"score": 4.4, "count": 115},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {"inMichelinGuide": true},
+    "confidence": "high",
+    "sources": [
+      "https://guide.michelin.com/en/lisboa-region/lisboa/restaurant/essencial",
+      "https://pt.restaurantguru.com/Essencial-Lisbon",
+      "https://www.tripadvisor.com/Restaurant_Review-g189158-d17725893-Reviews-Essencial-Lisbon_Lisbon_District_Central_Portugal.html"
+    ],
+    "notes": "Bairro Alto, Rua da Rosa 176, Chef Andre Lanca Cordeiro; in Michelin Guide (Selection, no star). Confirmed location."
+  },
+  {
+    "name": "Sushisaito",
+    "found": true,
+    "google": {"score": 4.6, "count": 257},
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://restaurantguru.com/Sushisaito-Lisbon"
+    ],
+    "notes": "Japanese, Av. Joao Crisostomo 23B, Saldanha - confirmed. Google rating per RestaurantGuru breakdown; no TripAdvisor/TheFork rating found."
+  },
+  {
+    "name": "Soya Noodle Bar",
+    "found": true,
+    "google": null,
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "low",
+    "sources": [
+      "https://www.ubereats.com/pt/store/soya-noodle-bar-saldanha/uDnPejA4Ww6el6QdGfKaJg",
+      "https://www.dig-in.pt/r/30021226/soya-noodle-bar-saldanha"
+    ],
+    "notes": "A Saldanha outpost exists only as delivery (Uber Eats) / DIG-IN listing. All rated platform pages (Google/TA/TheFork) belong to OTHER Soya branches (Cascais, Alges, Carcavelos, Orient), so no Saldanha-specific score could be reliably attributed."
+  },
+  {
+    "name": "Polémico",
+    "found": true,
+    "google": {"score": 4.8, "count": 259},
+    "tripadvisor": {"score": 3.9, "count": 7},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://pt.restaurantguru.com/Polemico-Lisbon",
+      "https://www.tripadvisor.com/Restaurant_Review-g189158-d33362706-Reviews-Polemico-Lisbon_Lisbon_District_Central_Portugal.html"
+    ],
+    "notes": "Rua do Sol ao Rato 61A (Rato) - confirmed. Google + TripAdvisor per RestaurantGuru breakdown and TA page."
+  },
+  {
+    "name": "Sky City Sichuan",
+    "found": true,
+    "google": {"score": 4.8, "count": 252},
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://pt.restaurantguru.com/Sky-City-Si-Chuan-Restaurant-Lisbon"
+    ],
+    "notes": "Full name 'Sky City Si Chuan Restaurant', R. Guilhermina Suggia 14A (Areeiro) - confirmed. A TA page exists under variant name 'Si Chuan Restaurante' (5.0/11) but address not confirmed identical, so TA left null to avoid mismatch."
+  },
+  {
+    "name": "Kau Pastrami House",
+    "found": true,
+    "google": {"score": 4.7, "count": 471},
+    "tripadvisor": {"score": 4.7, "count": 6},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {"timeOut": true},
+    "confidence": "high",
+    "sources": [
+      "https://pt.restaurantguru.com/KAU-Pastrami-House-Lisboa-Lisbon",
+      "https://www.tripadvisor.com/Restaurant_Review-g189158-d34113186-Reviews-Kau_Pastrami_House_Lisboa-Lisbon_Lisbon_District_Central_Portugal.html",
+      "https://www.timeout.pt/lisboa/pt/restaurantes/kau-pastrami-house"
+    ],
+    "notes": "Av. Duque de Avila 38H (Saldanha/Avenidas Novas) - confirmed. Time Out Lisboa listed."
+  },
+  {
+    "name": "Duna Kebab",
+    "found": true,
+    "google": {"score": 4.7, "count": 272},
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": null,
+    "editorial": {"timeOut": true, "pressMentions": 1},
+    "confidence": "high",
+    "sources": [
+      "https://pt.restaurantguru.com/Duna-Kebab-Lisbon",
+      "https://www.timeout.pt/lisboa/pt/restaurantes/duna-kebab",
+      "https://www.nit.pt/comida/restaurantes/duna-chega-ao-saldanha-para-quebrar-preconceitos-em-relacao-ao-kebab"
+    ],
+    "notes": "R. Dona Filipa de Vilhena 14E (Saldanha) - confirmed. Google per RestaurantGuru breakdown (RG aggregate label was glitched; Google figure used). Time Out + NIT press."
+  },
+  {
+    "name": "Da Noi",
+    "found": true,
+    "google": {"score": 4.6, "count": 634},
+    "tripadvisor": {"score": 4.1, "count": 50},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://pt.restaurantguru.com/Da-Noi-Lisbon",
+      "https://www.tripadvisor.com/Restaurant_Review-g189158-d23804927-Reviews-Da_Noi-Lisbon_Lisbon_District_Central_Portugal.html"
+    ],
+    "notes": "Italian, R. do Machadinho 44 (Lapa/Estrela) - confirmed. Google + TripAdvisor confirmed."
+  },
+  {
+    "name": "Boteco Arandu",
+    "found": true,
+    "google": {"score": 4.8},
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": null,
+    "editorial": {"timeOut": true, "pressMentions": 3},
+    "confidence": "medium",
+    "sources": [
+      "https://pt.restaurantguru.com/Arandu-Lisbon",
+      "https://www.timeout.pt/lisboa/pt/restaurantes/arandu",
+      "https://www.publico.pt/2026/07/16/publico-brasil/noticia/boteco-lisboa-charcutaria-artesanal-pratofeito-classicos-brasileiros-2181776",
+      "https://www.dn.pt/da-boca-para-fora/da-campanha-gacha-ao-produto-portugus-arandu-mostra-a-lisboa-outro-lado-da-gastronomia-brasileira"
+    ],
+    "notes": "Brazilian boteco, Rua de Entrecampos 27B - confirmed. Google score per RestaurantGuru (review count not retrieved - RG was rate-limiting). Strong press: Time Out, Publico, DN, NIT."
+  },
+  {
+    "name": "Palms Pizzeria",
+    "found": true,
+    "google": {"score": 4.8, "count": 200},
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://pt.restaurantguru.com/Palms-Pizzeria-Lisbon"
+    ],
+    "notes": "Tv. dos Mastros 25, near Cais do Sodre - confirmed. TripAdvisor page exists but not yet rated."
+  },
+  {
+    "name": "Maruoko",
+    "found": true,
+    "google": {"score": 4.9, "count": 147},
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": null,
+    "editorial": {"timeOut": true, "pressMentions": 1},
+    "confidence": "high",
+    "sources": [
+      "https://pt.restaurantguru.com/MARUOKO-Lisbon",
+      "https://www.timeout.pt/lisboa/pt/restaurantes/maruoko",
+      "https://www.nit.pt/comida/restaurantes/maruoko-panqueca-japonesa-em-camadas-e-estrela-desta-food-truck-em-belem"
+    ],
+    "notes": "Japanese okonomiyaki food-truck/small venue, R. Vieira Portuense 1 (Belem) - confirmed. Time Out + NIT press."
+  },
+  {
+    "name": "Regabofe",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 5.0},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {"timeOut": true},
+    "confidence": "medium",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g189158-d34610857-Reviews-Regabofe-Lisbon_Lisbon_District_Central_Portugal.html",
+      "https://www.timeout.pt/lisboa/pt/restaurantes/regabofe",
+      "https://regabofe.pt/"
+    ],
+    "notes": "Marisqueira, Rua Alexandre Herculano 17b (near Marques de Pombal / Sao Sebastiao / Av. Liberdade) - confirmed same restaurant. TripAdvisor 5.0; exact review count uncertain (cached snippets showed 6-11), so count omitted. Google rating not retrieved (RestaurantGuru rate-limited)."
+  },
+  {
+    "name": "Mammarua",
+    "found": true,
+    "google": null,
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": null,
+    "editorial": {"timeOut": true, "pressMentions": 1},
+    "confidence": "medium",
+    "sources": [
+      "https://www.timeout.pt/lisboa/pt/restaurantes/mammarua",
+      "https://www.nit.pt/comida/restaurantes/novidade-em-arroios-nao-e-mais-um-restaurante-italiano-e-da-sardenha"
+    ],
+    "notes": "Sardinian restaurant by Louise Bourrat & Marco Cossu (Gancho team) - uniquely identified. Actually sits in Penha de Franca/Arroios, not Beato (input area slightly off, same restaurant/city). No numeric platform rating retrieved (RestaurantGuru rate-limited). Time Out + NIT press."
+  }
+]

@@ -1,0 +1,198 @@
+[
+  {
+    "name": "O Vitor (Póvoa de Lanhoso)",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 4.6, "count": 684},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {"timeOut": true, "pressMentions": 2},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g660497-d4021832-Reviews-Restaurante_O_Victor-Povoa_de_Lanhoso_Braga_District_Northern_Portugal.html",
+      "https://www.timeout.pt/porto/pt/restaurantes/o-victor",
+      "https://www.jn.pt/pais/artigo/prato-do-dia-o-victor-na-povoa-de-lanhoso-e-um-templo-do-bacalhau/17759090"
+    ],
+    "notes": "Listed on TripAdvisor as 'O Victor' (bacalhau na brasa), #1 of 40 in Póvoa de Lanhoso; no reliable Google rating surfaced."
+  },
+  {
+    "name": "O Típico da Bairrada",
+    "found": true,
+    "google": {"score": 4.4, "count": 2737},
+    "tripadvisor": {"score": 4.0, "count": 292},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "medium",
+    "sources": [
+      "https://wanderlog.com/place/details/2267626/t%C3%ADpico-da-bairrada",
+      "https://rotadabairrada.pt/pt/onde-comer/restaurante-o-tipico"
+    ],
+    "notes": "Leitão house in the Bairrada region (Mealhada area); Google/TripAdvisor figures read via Wanderlog aggregator."
+  },
+  {
+    "name": "Os Martins",
+    "found": true,
+    "google": {"score": 4.4, "count": 522},
+    "tripadvisor": {"score": 4.0, "count": 31},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "medium",
+    "sources": [
+      "https://wanderlog.com/fr/list/geoCategory/201514",
+      "https://bellaciao.pt/restaurante/os-martins/",
+      "https://ar.tripadvisor.com/Restaurants-g1132025-c10680-Amadora_Lisbon_District_Central_Portugal.html"
+    ],
+    "notes": "R. Oliveira Martins 3, Amadora; Google via Wanderlog; TripAdvisor review count is low/approximate."
+  },
+  {
+    "name": "Canalha Comporta",
+    "found": true,
+    "google": null,
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": {"score": 9.0, "count": 29},
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.thefork.com/restaurant/canalha-comporta-r862130",
+      "https://sapo.pt/artigo/adeus-canalha-comporta-joao-rodrigues-fecha-restaurante-na-costa-alentejana-para-se-focar-no-espaco-em-lisboa-6adf878273157f9866cd333b"
+    ],
+    "notes": "Chef João Rodrigues' Comporta/Sublime venue (Grândola); TheFork only. Distinct from Michelin 'Canalha' in Lisbon; Comporta location has since closed."
+  },
+  {
+    "name": "O Farol",
+    "found": true,
+    "google": {"score": 4.5, "count": 1652},
+    "tripadvisor": {"score": 4.1, "count": 392},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "medium",
+    "sources": [
+      "https://wanderlog.com/place/details/1896449/o-farol",
+      "https://www.tripadvisor.co.uk/Restaurant_Review-g3295819-d2652606-Reviews-Restaurante_Farol-Portinho_da_Arrabida_Setubal_District_Alentejo.html"
+    ],
+    "notes": "Beachfront 'Restaurante Farol' at Portinho da Arrábida (Setúbal); Google exact via Wanderlog, TripAdvisor count ~392 (approximate)."
+  },
+  {
+    "name": "Zé Manel dos Ossos",
+    "found": true,
+    "google": {"score": 4.6, "count": 3230},
+    "tripadvisor": {"score": 4.5, "count": 2152},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://wanderlog.com/place/details/515137/z%C3%A9-manel-dos-ossos",
+      "https://www.tripadvisor.com/Restaurant_Review-g189143-d1074962-Reviews-Ze_Manel_dos_Ossos-Coimbra_Coimbra_District_Central_Portugal.html"
+    ],
+    "notes": "Famous Coimbra tasca; Google and TripAdvisor figures via Wanderlog aggregator."
+  },
+  {
+    "name": "Pear",
+    "found": true,
+    "google": null,
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": null,
+    "editorial": {"inMichelinGuide": true, "pressMentions": 1},
+    "confidence": "medium",
+    "sources": [
+      "https://guide.michelin.com/en/faro-region/faro/restaurant/pearl-1217733",
+      "https://www.thetimes.com/life-style/food-drink/article/pearl-restaurant-review-c89w33g9r"
+    ],
+    "notes": "Matched to 'Pearl', Faro (Av. da República 50), a MICHELIN Guide listed counter restaurant (no star). Google/TripAdvisor left null: numbers available only as soft ranges and ambiguous with the older 'Sushi Pearl' at the same address."
+  },
+  {
+    "name": "Capa Negra",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 3.6, "count": 281},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "low",
+    "sources": [
+      "https://www.tripadvisor.es/Restaurant_Review-g189180-d7591690-Reviews-Capa_Negra-Porto_Porto_District_Northern_Portugal.html",
+      "https://www.tripadvisor.com/Restaurant_Review-g189180-d1644595-Reviews-Restaurante_Capa_Negra_II-Porto_Porto_District_Northern_Portugal.html"
+    ],
+    "notes": "AMBIGUOUS. Reported the exact-name 'Capa Negra' TripAdvisor entry (3.6/281, Rua Barros Lima). The well-known francesinha institution is 'Capa Negra II' (TripAdvisor 3.7/~1789) — identity of the intended restaurant is unclear."
+  },
+  {
+    "name": "Parea",
+    "found": true,
+    "google": null,
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": {"score": 9.3, "count": 414},
+    "editorial": {},
+    "confidence": "medium",
+    "sources": [
+      "https://www.thefork.pt/restaurante/parea-r863245",
+      "https://newinoeiras.nit.pt/comida/padel-petiscos-mediterranicos-e-sunsets-e-assim-o-novo-espaco-mais-cool-de-paco-de-arcos"
+    ],
+    "notes": "Mediterranean restaurant-bar in Paço de Arcos (Oeiras municipality), Tejo view; TheFork only. No Google rating found."
+  },
+  {
+    "name": "Costa Nossa",
+    "found": true,
+    "google": {"score": 4.7, "count": 138},
+    "tripadvisor": {"score": 4.4, "count": 491},
+    "opentable": null,
+    "thefork": {"score": 9.4, "count": 156},
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.donde-onde-where.com/pt/margem-sul/sesimbra/costa-nossa",
+      "https://www.thefork.com/restaurant/costa-nossa-sesimbra-marisqueira-e-cocktail-bar-r853659/reviews"
+    ],
+    "notes": "Costa Nossa - Sesimbra Marisqueira e Cocktail Bar; all three platforms found."
+  },
+  {
+    "name": "O Rastilho",
+    "found": true,
+    "google": {"score": 4.5, "count": 328},
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": null,
+    "editorial": {"timeOut": true},
+    "confidence": "medium",
+    "sources": [
+      "https://os-melhores-restaurantes.pt/barcarena/restaurantes/22349-o-rastilho.html",
+      "https://www.timeout.pt/lisboa/pt/restaurantes/rastilho"
+    ],
+    "notes": "Traditional restaurant in Barcarena (Oeiras); Google 4.5/328; no TripAdvisor listing found; has a Time Out Lisboa page."
+  },
+  {
+    "name": "Tia Rosa",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 4.1, "count": 455},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.pt/Restaurant_Review-g5561695-d7024079-Reviews-Restaurante_Tia_Rosa-Melides_Grandola_Setubal_District_Alentejo.html"
+    ],
+    "notes": "Restaurante Tia Rosa, Melides (Grândola); #1 of 14 in Melides on TripAdvisor; no reliable Google figure found."
+  },
+  {
+    "name": "Quinta dos Sabores",
+    "found": true,
+    "google": {"score": 4.7, "count": 607},
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://wanderlog.com/place/details/1117324/quinta-dos-sabores",
+      "https://www.tripadvisor.de/Restaurant_Review-g1947933-d7787022-Reviews-Quinta_dos_Sabores-Rabo_de_Peixe_Sao_Miguel_Azores.html"
+    ],
+    "notes": "Farm-to-table, Rabo de Peixe, São Miguel; Google 4.7/607 (Wanderlog). TripAdvisor left null due to conflicting scores (4.5 vs 4.7) across sources, ~622 reviews."
+  }
+]

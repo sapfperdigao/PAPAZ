@@ -1,0 +1,123 @@
+[
+  {
+    "name": "Feito no Zambujal",
+    "found": true,
+    "google": null,
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": null,
+    "editorial": { "pressMentions": 2 },
+    "confidence": "medium",
+    "sources": [
+      "https://www.guiarepsol.com/pt/comer/feito-no-zambujal-algarve/",
+      "https://cm-alcoutim.pt/5320/feito-no-zambujal",
+      "https://versa.iol.pt/restaurante/gastronomia-portuguesa/ljubomir-stanisic-ja-la-esteve-no-restaurante-onde-a-mesa-se-poe-como-em-casa/20260817/6a82e5750cf2b42132dbdefe"
+    ],
+    "notes": "Identified: reservation-only communal-table restaurant/charcuterie producer in Zambujal, Vaqueiros, Alcoutim (Algarve). Press features (Guia Repsol, IOL/Versa) but no public Google/TripAdvisor/TheFork rating found."
+  },
+  {
+    "name": "Restaurante Garrafeira Veneza",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 4.4, "count": 654},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.co.uk/Restaurant_Review-g1896360-d739799-Reviews-Veneza-Paderne_Albufeira_Faro_District_Algarve.html",
+      "https://lifecooler.com/artigo/comer/restaurante-garrafeira-veneza/337861/",
+      "https://www.ondevamosjantar.com/restaurante-garrafeira-veneza-algarve/"
+    ],
+    "notes": "Garrafeira Veneza wine-cellar restaurant in Paderne, Albufeira (Algarve); #1 of 12 in Paderne on TripAdvisor. Google Maps score not reliably found."
+  },
+  {
+    "name": "Tasca do Celso",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 4.3, "count": 2869},
+    "opentable": null,
+    "thefork": {"score": 9.6, "count": 1127},
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.es/Restaurant_Review-g784072-d941317-Reviews-Tasca_Do_Celso-Vila_Nova_de_Milfontes_Beja_District_Alentejo.html",
+      "https://www.thefork.com/restaurant/tasca-do-celso-r815181"
+    ],
+    "notes": "Well-known Alentejo restaurant in Vila Nova de Milfontes (Odemira). Google Maps score not reliably found in sources."
+  },
+  {
+    "name": "Lamelas",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 3.8, "count": 243},
+    "opentable": null,
+    "thefork": null,
+    "editorial": { "inMichelinGuide": true, "pressMentions": 1 },
+    "confidence": "high",
+    "sources": [
+      "https://guide.michelin.com/us/en/setubal/porto-covo_2427368/restaurant/lamelas",
+      "https://www.tripadvisor.es/Restaurant_Review-g1602950-d23411382-Reviews-Lamelas-Porto_Covo_Setubal_District_Alentejo.html",
+      "https://www.guiarepsol.com/pt/comer/restaurante-lamelas-porto-covo/"
+    ],
+    "notes": "In the MICHELIN Guide (recommended, Porto Covo) and featured by Guia Repsol. TripAdvisor 3.8/243. Google rating sources conflicted (4.2 vs 4.3) so left null."
+  },
+  {
+    "name": "Trafaria na Brasa",
+    "found": false,
+    "google": null,
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "low",
+    "sources": [
+      "https://www.cm-almada.pt/trafaria-na-brasa-0",
+      "https://expresso.pt/boa-cama-boa-mesa/2025-07-26-entrada-livre-e-mesa-comunitaria-trafaria-na-brasa-junta-pescadores-restaurantes-e-musica-ao-vivo-73eb6fc0"
+    ],
+    "notes": "\"Trafaria na Brasa\" is a community food-and-music event on the Trafaria riverfront (Almada), not a standalone restaurant; no platform ratings exist for it."
+  },
+  {
+    "name": "As Colunas",
+    "found": true,
+    "google": {"score": 4.4},
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": {"score": 9.0, "count": 273},
+    "editorial": {},
+    "confidence": "medium",
+    "sources": [
+      "https://www.thefork.pt/restaurante/as-colunas-r836811",
+      "https://wanderlog.com/list/geoCategory/1300958/best-portuguese-foods-and-restaurants-in-amadora",
+      "https://vinsip.app/restaurants/portugal/amadora/"
+    ],
+    "notes": "As Colunas, Amadora. TheFork 9.0/273. Google ~4.4/5 per aggregators (exact review count not confirmed, so omitted)."
+  },
+  {
+    "name": "Sala do Chef",
+    "found": false,
+    "google": null,
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "low",
+    "sources": [],
+    "notes": "No reliable listing or rating found for a restaurant named \"Sala do Chef\" in Montijo; could not confidently identify it."
+  },
+  {
+    "name": "Casa do Lavrador",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 4.5, "count": 39},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://visitbaiao.pt/en/ponto-de-interesse/restaurante-casa-do-lavrador-museu-rural-e-etnografico/",
+      "https://www.tripadvisor.com.br/Restaurants-g1719238-Baiao_Porto_District_Northern_Portugal.html"
+    ],
+    "notes": "Restaurante / Museu Rural e Etnografico 'A Casa do Lavrador' in Baiao. TripAdvisor 4.5/39. No Google rating found."
+  }
+]

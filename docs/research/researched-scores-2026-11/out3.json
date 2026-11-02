@@ -1,0 +1,203 @@
+[
+  {
+    "name": "Manjar do Marquês",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 3.8, "count": 1048},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {"pressMentions": 1},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.pt/Restaurant_Review-g580254-d3849327-Reviews-Restaurante_O_Manjar_Do_Marques-Pombal_Leiria_District_Central_Portugal.html",
+      "https://www.tripadvisor.pt/Restaurants-g580254-Pombal_Leiria_District_Central_Portugal.html",
+      "https://expresso.pt/boa-cama-boa-mesa/iniciativas-produtos/2025-11-14-a-casa-do-inconfundivel-arroz-de-tomate-3bc9a4c2"
+    ],
+    "notes": "O Manjar do Marquês, Pombal: TripAdvisor 3.8/5 (#6 of 90). No Google/TheFork score found. Press: Expresso Boa Cama Boa Mesa."
+  },
+  {
+    "name": "Casa Espresso",
+    "found": true,
+    "google": {"score": 4.7},
+    "tripadvisor": {"score": 4.4, "count": 128},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "medium",
+    "sources": [
+      "https://www.tripadvisor.de/Restaurant_Review-g189180-d8114433-Reviews-Casa_Expresso-Porto_Porto_District_Northern_Portugal.html",
+      "https://booked.ai/restaurants/casa-expresso"
+    ],
+    "notes": "Matched 'Casa Expresso' (one-letter spelling diff) in Porto. TripAdvisor 4.4/5 (128). Google 4.7 via aggregator (booked.ai), review count not confirmed."
+  },
+  {
+    "name": "Garagem 33",
+    "found": true,
+    "google": {"score": 4.3},
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": null,
+    "editorial": {"pressMentions": 3},
+    "confidence": "medium",
+    "sources": [
+      "https://bellaciao.pt/restaurante/garagem-33/",
+      "https://www.tripadvisor.com/Restaurant_Review-g189171-d25987822-Reviews-Garagem33-Braga_Braga_District_Northern_Portugal.html",
+      "https://www.opentable.com/r/garagem-33-vila-verde",
+      "https://expresso.pt/boa-cama-boa-mesa/2025-05-08-em-vila-verde-este-restaurante-comecou-na-garagem-de-casa-e-tornou-se-santuario-de-cozinha-tradicional-a3dea4a4",
+      "https://www.nit.pt/comida/restaurantes/restaurante-braga-nasceu-garagem-hoje-serve-primeiro-ministro",
+      "https://versa.iol.pt/restaurante/portugal/esta-provado-nesta-garagem-come-se-a-melhor-comida-portuguesa/20250910/68bad71fd34e3f0baea26243"
+    ],
+    "notes": "Garagem 33 is in Soutelo, Vila Verde (Braga district), not Braga city. Google ~4.3 (700+) via directory; exact count unconfirmed. TripAdvisor profile exists but no score found; OpenTable has 0 reviews. Press: Expresso, NIT, VERSA; also listed in Guia Repsol."
+  },
+  {
+    "name": "Ninho",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 4.7, "count": 492},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://en.tripadvisor.com.hk/Restaurant_Review-g658385-d5964658-Reviews-Restaurante_O_Ninho-Montijo_Setubal_District_Alentejo.html",
+      "https://www.tripadvisor.pt/Restaurants-g658385-Montijo_Setubal_District_Alentejo.html"
+    ],
+    "notes": "Restaurante O Ninho, Atalaia/Montijo: TripAdvisor 4.7/5 (~492, #2 of 150). No Google source confirmed a number; the TheFork 'O Ninho' listing is in Coimbra, not Montijo, so left null."
+  },
+  {
+    "name": "Páteo Real",
+    "found": true,
+    "google": {"score": 4.2},
+    "tripadvisor": {"score": 4.2, "count": 242},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.fr/Restaurant_Review-g1137876-d4235350-Reviews-Restaurante_Pateo_Real-Alter_do_Chao_Portalegre_District_Alentejo.html",
+      "https://restaurantguru.com/Pateo-Real-Alter-do-Chao-Portalegre-District"
+    ],
+    "notes": "Páteo Real, Alter do Chão: TripAdvisor 4.2/5 (#1 in town; review count varies ~209-247). Google 4.2 via restaurantguru (mirrors Google), count not given."
+  },
+  {
+    "name": "Sabores do Campo",
+    "found": true,
+    "google": null,
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": {"score": 9.6, "count": 222},
+    "editorial": {"pressMentions": 1},
+    "confidence": "high",
+    "sources": [
+      "https://www.thefork.pt/restaurante/sabores-do-campo-r730803",
+      "https://www.thefork.pt/restaurante/sabores-do-campo-r730803/avaliacoes",
+      "https://www.theportugalnews.com/news/2023-06-08/food-review-sabores-do-campo/78367"
+    ],
+    "notes": "Sabores do Campo in Santo Isidro de Pegões (Montijo): TheFork 9.6/10 (222). Disambiguated from same-named places in Algarve/Beja/Palmela. No Google/TripAdvisor score found. Press: The Portugal News."
+  },
+  {
+    "name": "A Casa do Pescador",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 4.6, "count": 363},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurants-g658385-Montijo_Setubal_District_Alentejo.html",
+      "https://www.mun-montijo.pt/conhecer/onde-comer/restaurantes/poi/casa-do-pescador"
+    ],
+    "notes": "Casa do Pescador, Montijo: TripAdvisor 4.6/5 (363). Location confirmed via Montijo municipal listing. No Google/TheFork score found."
+  },
+  {
+    "name": "Girassol (Alcochete)",
+    "found": false,
+    "google": null,
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "low",
+    "sources": [],
+    "notes": "Could not confirm any 'Girassol' restaurant in Alcochete. Same-named restaurants exist in Montijo/Sarilhos Grandes, Quarteira, Porto, Ponte de Lima, Moita - none in Alcochete - so not confidently identified."
+  },
+  {
+    "name": "Romeu e Julieta Hamburger",
+    "found": true,
+    "google": null,
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": {"score": 9.6, "count": 1022},
+    "editorial": {"pressMentions": 1},
+    "confidence": "high",
+    "sources": [
+      "https://www.thefork.pt/restaurante/romeu-julieta-r822450",
+      "https://www.thefork.com/restaurant/romeu-julieta-r822450/reviews",
+      "https://newinoeiras.nit.pt/comida/romeu-e-julieta-novo-restaurante-de-oeiras-une-a-paixao-por-hamburgueres-e-pizzas"
+    ],
+    "notes": "'Romeu + Julieta' (burgers & pizza), Oeiras: TheFork 9.6/10 (~1022-1029). No Google/TripAdvisor score found. Press: NIT."
+  },
+  {
+    "name": "Mato à Vista",
+    "found": true,
+    "google": null,
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": {"score": 9.4, "count": 1060},
+    "editorial": {"pressMentions": 1},
+    "confidence": "high",
+    "sources": [
+      "https://www.thefork.pt/restaurante/mato-a-vista-r312853/avaliacoes",
+      "https://www.thefork.co.uk/restaurant/mato-a-vista-r312853",
+      "https://www.hotspotsalgarve.com/restaurants/mato-a-vista-food-wine/"
+    ],
+    "notes": "Mato à Vista, Paderne (Albufeira): TheFork 9.4/10 (~1060+). No Google/TripAdvisor score found. Editorial review: Hotspots Algarve (8.5/10)."
+  },
+  {
+    "name": "O Landim",
+    "found": true,
+    "google": null,
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": {"score": 9.0, "count": 820},
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.thefork.com/restaurant/landim-r736259",
+      "https://www.thefork.com/restaurant/landim-r736259/reviews"
+    ],
+    "notes": "'Landim', Alcobaça: TheFork 9.0/10 (~820+). No TripAdvisor/Google score found in sources."
+  },
+  {
+    "name": "Tia Isabel",
+    "found": true,
+    "google": {"score": 4.6, "count": 3033},
+    "tripadvisor": {"score": 4.4, "count": 865},
+    "opentable": null,
+    "thefork": {"score": 9.5, "count": 3900},
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.pt/Restaurant_Review-g189171-d7023511-Reviews-Restaurante_Tia_Isabel-Braga_Braga_District_Northern_Portugal.html",
+      "https://www.thefork.pt/restaurante/tia-isabel-r65069",
+      "https://rent-a-boat.pt/braga/tia-isabel/"
+    ],
+    "notes": "Tia Isabel, Braga: TripAdvisor 4.4/5 (865), TheFork 9.5/10 (~3900-4000, count approx). Google 4.6/5 (~3033) via directory (rent-a-boat.pt), not Google directly."
+  },
+  {
+    "name": "O Golfinho",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 3.9, "count": 405},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.co.uk/Restaurant_Review-g189112-d3293551-Reviews-O_Golfinho-Albufeira_Faro_District_Algarve.html",
+      "https://restauranteogolfinho.pt/"
+    ],
+    "notes": "O Golfinho, Praia do Barranco das Belharucas (Albufeira): TripAdvisor 3.9/5 (~405, varies 378-405). Location confirmed via official site. No Google/TheFork score found."
+  }
+]

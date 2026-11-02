@@ -1,0 +1,188 @@
+[
+  {
+    "name": "Bodega Brava",
+    "found": true,
+    "google": {"score": 4.8, "count": 339},
+    "tripadvisor": {"score": 5.0, "count": 23},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g189154-d32813825-Reviews-Bodega_Brava-Cascais_Lisbon_District_Central_Portugal.html",
+      "https://www.donde-onde-where.com/pt/cascais/cascais-centro/bodega-brava-bar-e-tapas"
+    ],
+    "notes": "Tapas bar in Cascais Centro; TripAdvisor 5.0/23 (#121 of 659), Google 4.8/339 per aggregator citing Google reviews."
+  },
+  {
+    "name": "Srikaya",
+    "found": true,
+    "google": {"score": 4.6, "count": 462},
+    "tripadvisor": {"score": 4.5, "count": 22},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g189163-d12946061-Reviews-Srikaya-Setubal_Setubal_District_Alentejo.html",
+      "https://pt.restaurantguru.com/Srikaya-Setubal-Municipality",
+      "https://local.infobel.pt/PT101753723-265523632/srikaya-setubal.html"
+    ],
+    "notes": "Portuguese/Alentejo restaurant at Praca do Quebedo 42, Setubal; RestaurantGuru explicitly cites Google 4.6, Infobel shows 462 Google ratings."
+  },
+  {
+    "name": "Casa Ideal",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 4.4, "count": 485},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g6214899-d5959839-Reviews-Restaurante_Casa_Ideal-Trafaria_Almada_Setubal_District_Alentejo.html"
+    ],
+    "notes": "'Restaurante Casa Ideal', seafood, #1 of 12 in Trafaria (Almada). No source clearly labelled a Google figure (aggregators disagreed), so google left null."
+  },
+  {
+    "name": "Restaurante Toninho",
+    "found": false,
+    "google": null,
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "low",
+    "sources": [],
+    "notes": "Could not identify any restaurant named Toninho in Montijo; not in TripAdvisor/RestaurantGuru Montijo listings (only a 'Toninho' cafe exists in Lisbon)."
+  },
+  {
+    "name": "Voraz",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 4.9, "count": 106},
+    "opentable": null,
+    "thefork": {"score": 9.5},
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g189151-d27748386-Reviews-Voraz_Barreiro-Barreiro_Setubal_District_Alentejo.html",
+      "https://www.thefork.pt/restaurante/voraz-cozinha-de-raiz-r822128/avaliacoes"
+    ],
+    "notes": "Modern Portuguese ('Voraz - Cozinha de Raiz') in Barreiro municipal market; #1 of 90. TripAdvisor 4.9/106, TheFork 9.5/10 (review count not shown)."
+  },
+  {
+    "name": "Calma Calma",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 4.3, "count": 9},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g189163-d34144961-Reviews-Calma_Calma-Setubal_Setubal_District_Alentejo.html"
+    ],
+    "notes": "Italian restaurant on Rua Antao Girao, Setubal; TripAdvisor 4.3 with few reviews (7-9)."
+  },
+  {
+    "name": "Mar Azul 2",
+    "found": true,
+    "google": null,
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "low",
+    "sources": [
+      "https://pt.restaurantguru.com/Mar-Azul-2-Setubal-Municipality",
+      "https://www.tripadvisor.com/Restaurant_Review-g189163-d6507839-Reviews-Snack_Bar_Mar_Azul-Setubal_Setubal_District_Alentejo.html"
+    ],
+    "notes": "Restaurant exists in Setubal, but ratings could not be cleanly attributed: the TripAdvisor 'Snack-Bar Mar Azul' (4.5/62) listing is distinct from 'Mar Azul 2', and RestaurantGuru showed an unreliable 1.7, so no score reported."
+  },
+  {
+    "name": "Delícia",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 4.6, "count": 30},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "medium",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g189163-d10290335-Reviews-Snak_Bar_Delicia-Setubal_Setubal_District_Alentejo.html"
+    ],
+    "notes": "Matched to 'Snack-Bar Delicia' in Setubal (TripAdvisor 4.6/30, #112). Name match plausible but not certain."
+  },
+  {
+    "name": "Chapa 7",
+    "found": true,
+    "google": {"score": 4.5},
+    "tripadvisor": {"score": 4.5, "count": 582},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g659913-d6886485-Reviews-Chapa_7-Santarem_Santarem_District_Central_Portugal.html",
+      "https://pt.restaurantguru.com/Chapa-7-Santarem-Santarem-District"
+    ],
+    "notes": "'Chapa 7' marisqueira/cervejaria, Santarem; #3 of 112. TripAdvisor 4.5/582; RestaurantGuru explicitly cites Google 4.5 (Google review count not shown)."
+  },
+  {
+    "name": "Retiro do Capitanga",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 3.7, "count": 128},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g189164-d8092751-Reviews-Retiro_Do_Capitanga-Sintra_Sintra_Municipality_Lisbon_District_Central_Portugal.html"
+    ],
+    "notes": "TripAdvisor 3.7/128 (#178 of 320 in Sintra)."
+  },
+  {
+    "name": "Baco Coffee Lab",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 4.6, "count": 10},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g189180-d27944883-Reviews-Baco_Coffee_Lab-Porto_Porto_District_Northern_Portugal.html"
+    ],
+    "notes": "Specialty coffee shop (Largo Alexandre Sa Pinto), Porto; TripAdvisor 4.6/10. No verified Google figure found."
+  },
+  {
+    "name": "O Cantinho do João",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 4.1, "count": 25},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g3135840-d10271903-Reviews-Restaurante_O_Cantinho_do_Joao-Odivelas_Lisbon_District_Central_Portugal.html"
+    ],
+    "notes": "'Restaurante O Cantinho do Joao', traditional Portuguese, Odivelas; TripAdvisor 4.1/25 (#32 of 121)."
+  },
+  {
+    "name": "Sushi Pearl",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 3.9, "count": 307},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "medium",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g189116-d3687414-Reviews-Sushi_Pearl-Faro_Faro_District_Algarve.html"
+    ],
+    "notes": "Input city 'Algarve' is a region; matched Sushi Pearl flagship in Faro (Algarve, since 2012), TripAdvisor 3.9/307. Brand has other Algarve branches, so exact location is approximate."
+  }
+]

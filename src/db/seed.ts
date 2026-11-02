@@ -8,7 +8,7 @@ import { newId } from '@/utils/id';
 // Bump whenever the seed content changes (new restaurants, or updated
 // ratings/editorial). An already-populated DB whose stored seed_version is
 // behind this value gets a one-time, non-destructive re-sync via syncSeedData.
-export const SEED_VERSION = 3;
+export const SEED_VERSION = 4;
 
 function seedZone(r: SeedRestaurant): string | undefined {
   return r.zone ?? r.city ?? undefined;

@@ -1,0 +1,188 @@
+[
+  {
+    "name": "Casa de Pasto o Amaral",
+    "found": true,
+    "google": {"score": 4.6},
+    "tripadvisor": {"score": 4.4, "count": 250},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g4464955-d8335212-Reviews-Casa_de_Pasto_O_Amaral-Porto_Formoso_Sao_Miguel_Azores.html",
+      "https://restaurantguru.com/Casa-de-Pasto-O-Amaral-Porto-Formoso"
+    ],
+    "notes": "Casa de Pasto O Amaral, Porto Formoso (São Miguel). TripAdvisor 4.4 (250 reviews); Google 4.6 per Restaurant Guru (review count not stated)."
+  },
+  {
+    "name": "Gastrónomo",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 4.7, "count": 2740},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g189135-d8630820-Reviews-Restaurante_Gastronomo-Ponta_Delgada_Sao_Miguel_Azores.html"
+    ],
+    "notes": "Restaurante Gastronomo, Ponta Delgada. Ranked #1 of 471 on TripAdvisor, 4.7 (2,740 reviews)."
+  },
+  {
+    "name": "Otaka",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 4.7, "count": 602},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g189135-d13436397-Reviews-Otaka-Ponta_Delgada_Sao_Miguel_Azores.html",
+      "https://otakarestaurant.com/"
+    ],
+    "notes": "Õtaka (Nikkei cuisine), Ponta Delgada. TripAdvisor 4.7 (602 reviews), #15. Google rating not separately confirmed (Restaurant Guru was unavailable)."
+  },
+  {
+    "name": "Abel",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 4.4, "count": 468},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "medium",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g1190880-d13117367-Reviews-A_Casa_do_Abel-Agua_de_Pau_Sao_Miguel_Azores.html"
+    ],
+    "notes": "Matched to 'A Casa do Abel', Água de Pau (São Miguel) — the well-known 'Abel' restaurant on the island. TripAdvisor 4.4 (468 reviews). Medium confidence due to name expansion."
+  },
+  {
+    "name": "Bar Caloura",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 4.5, "count": 2898},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g20976230-d3519463-Reviews-Bar_Caloura-Caloura_Sao_Miguel_Azores.html"
+    ],
+    "notes": "Bar Caloura, Caloura (São Miguel). TripAdvisor 4.5 (2,898 reviews)."
+  },
+  {
+    "name": "Saca Rolhas",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 4.3, "count": 1215},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g189134-d4282586-Reviews-Saca_Rolhas_Taberna-Sao_Miguel_Azores.html"
+    ],
+    "notes": "Saca-Rolhas Taberna, São Miguel (Ponta Delgada). TripAdvisor 4.3 (1,215 reviews)."
+  },
+  {
+    "name": "Tua Madre",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 4.2, "count": 129},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g189106-d21223690-Reviews-Tua_Madre-Evora_Evora_District_Alentejo.html"
+    ],
+    "notes": "Tua Madre, Évora. TripAdvisor 4.2 (129 reviews), #60 of 281 in Évora."
+  },
+  {
+    "name": "Floresta (Caxias)",
+    "found": false,
+    "google": null,
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "low",
+    "sources": [],
+    "notes": "Could not confidently identify a restaurant named 'Floresta' specifically in Caxias (Oeiras). TripAdvisor returned only 'Floresta' in Pataias and Arcos de Valdevez (wrong towns); the nearest Oeiras match is 'Floresta de Algés' in Algés, a different area. Left unscored to avoid misattribution."
+  },
+  {
+    "name": "Rampa do Pragal",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 4.8, "count": 51},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g1022768-d24067098-Reviews-Restaurante_Rampa_Do_Pragal-Almada_Setubal_District_Alentejo.html"
+    ],
+    "notes": "Restaurante Rampa do Pragal, Almada (Pragal). TripAdvisor 4.8 (51 reviews), #15 of 292."
+  },
+  {
+    "name": "Austa",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 4.8, "count": 230},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {"inMichelinGuide": true, "pressMentions": 1},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g189118-d26526326-Reviews-Austa-Loule_Faro_District_Algarve.html",
+      "https://guide.michelin.com/ca/en/faro-region/almancil/restaurant/austa",
+      "https://www.portugalresident.com/austa-named-in-2026-edition-of-portugals-michelin-guide/"
+    ],
+    "notes": "austa, Almancil (Loulé/Algarve). TripAdvisor 4.8 (230 reviews), #3 of 285. Listed in the Michelin Guide Portugal (2026 edition); also a TheFork Awards nominee."
+  },
+  {
+    "name": "Mezé",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 4.7, "count": 43},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g189163-d27123310-Reviews-Meze-Setubal_Setubal_District_Alentejo.html"
+    ],
+    "notes": "Mezé, Setúbal. TripAdvisor 4.7 (43 reviews), #38 of 407."
+  },
+  {
+    "name": "Taberna da Maré",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 4.2, "count": 880},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g189120-d4413099-Reviews-Taberna_da_Mare-Portimao_Faro_District_Algarve.html"
+    ],
+    "notes": "Taberna da Maré, Portimão. TripAdvisor 4.2 (880 reviews), #90 of 670."
+  },
+  {
+    "name": "St. John",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 4.0, "count": 1258},
+    "opentable": {"score": 4.7, "count": 4531},
+    "thefork": null,
+    "editorial": {"inMichelinGuide": true, "michelinStars": 1},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.co.uk/Restaurant_Review-g186338-d1007175-Reviews-St_John-London_England.html",
+      "https://www.opentable.co.uk/st-john",
+      "https://guide.michelin.com/gb/en/greater-london/london/restaurant/st-john"
+    ],
+    "notes": "St. JOHN, Smithfield, London. TripAdvisor 4.0 (1,258 reviews); OpenTable 4.7 (4,531 reviews). Holds 1 MICHELIN Star (2023-2026 editions)."
+  }
+]

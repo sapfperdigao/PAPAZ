@@ -1,0 +1,193 @@
+[
+  {
+    "name": "Iru (IRÚ) Omakase",
+    "found": true,
+    "google": {"score": 4.9, "count": 142},
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": null,
+    "editorial": {"timeOut": true},
+    "confidence": "high",
+    "sources": [
+      "https://wanderlog.com/list/geoCategory/412039/best-sushi-restaurants-and-sushi-bars-in-lisbon",
+      "https://www.timeout.pt/lisboa/pt/restaurantes/iru"
+    ],
+    "notes": "8-seat omakase, Travessa da Fábrica das Sedas, Lisbon. Google 4.9 (~142-146 across snapshots); Time Out Lisboa page. No TripAdvisor/TheFork listing found."
+  },
+  {
+    "name": "Nepal (unresolved)",
+    "found": false,
+    "google": null,
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "low",
+    "sources": [],
+    "notes": "Name is explicitly flagged unresolved; cannot identify a specific restaurant in Lisbon from this."
+  },
+  {
+    "name": "Casa Galega",
+    "found": true,
+    "google": {"score": 4.6},
+    "tripadvisor": {"score": 4.3, "count": 160},
+    "opentable": null,
+    "thefork": {"score": 9.7, "count": 2441},
+    "editorial": {"pressMentions": 1},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g1212457-d1746770-Reviews-Casa_Galega-Paco_de_Arcos_Oeiras_Lisbon_District_Central_Portugal.html",
+      "https://www.thefork.pt/restaurante/casa-galega-paco-de-arcos-r64554",
+      "https://os-melhores-restaurantes.pt/casa-galega-26611.html",
+      "https://expresso.pt/boa-cama-boa-mesa/2024-12-17-com-adn-galego-este-restaurante-em-paco-de-arcos-e-uma-referencia-ha-mais-de-30-anos-96b75173"
+    ],
+    "notes": "Paço de Arcos (TripAdvisor id d1746770, #9 of 65). Google ~4.6 via aggregator mirror, exact count unknown. Expresso Boa Cama Boa Mesa feature."
+  },
+  {
+    "name": "O Pescador (Lagamecas)",
+    "found": false,
+    "google": null,
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "low",
+    "sources": [],
+    "notes": "No listing found for O Pescador in Lagameças/Palmela on any platform; same-named restaurants exist only in other towns (Cascais, Lagos, Sagres, Azores). Could not confirm identity."
+  },
+  {
+    "name": "Honor Sushi",
+    "found": true,
+    "google": {"score": 4.8, "count": 1683},
+    "tripadvisor": {"score": 4.6},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.donde-onde-where.com/pt/margem-sul/caparica/honor-sushi-contemporanea",
+      "https://en.tripadvisor.com.hk/Restaurants-g1904446-Charneca_da_Caparica_Setubal_District_Alentejo.html"
+    ],
+    "notes": "Honor Sushi & Contemporânea, Charneca da Caparica (Almada). Google 4.8/1683; TripAdvisor ~4.6 (count ~95-100, left out as uncertain). No TheFork page."
+  },
+  {
+    "name": "Churrasco da Amoreirinha",
+    "found": true,
+    "google": {"score": 4.6},
+    "tripadvisor": {"score": 4.1, "count": 135},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g12904147-d12709988-Reviews-Churrasco_da_Amoreirinha-Santo_Estevao_Santarem_District_Central_Portugal.html",
+      "https://bellaciao.pt/restaurante/churrasco-da-amoreirinha/"
+    ],
+    "notes": "Santo Estêvão, Benavente (Santarém district). TripAdvisor 4.1/135 (#2 of 6 in Santo Estêvão). Google ~4.6 via mirror with 1000+ reviews, exact count unknown."
+  },
+  {
+    "name": "Tasca do Toninho",
+    "found": true,
+    "google": {"score": 4.4, "count": 758},
+    "tripadvisor": {"score": 4.3, "count": 90},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {"timeOut": true},
+    "confidence": "high",
+    "sources": [
+      "https://wanderlog.com/place/details/3090362/restaurante-tasca-do-toninho",
+      "https://www.timeout.pt/lisboa/pt/restaurantes/tasca-do-toninho"
+    ],
+    "notes": "Setúbal (São Sebastião). Google 4.4/758, TripAdvisor 4.3/90. Time Out page. No TheFork listing."
+  },
+  {
+    "name": "Tasquinha da Costa",
+    "found": true,
+    "google": {"score": 4.7, "count": 219},
+    "tripadvisor": {"score": 4.6, "count": 47},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "medium",
+    "sources": [
+      "https://www.sluurpy.com/pt/costa-da-caparica/restaurant/2188355/tasquinha-da-costa",
+      "https://www.tripadvisor.pt/Restaurant_Review-g656856-d12028861-Reviews-Tasquinha_da_Costa-Costa_da_Caparica_Setubal_District_Alentejo.html"
+    ],
+    "notes": "Rua Mestre Ernestino, Costa da Caparica (Almada). Google 4.7/219 via Sluurpy mirror; TripAdvisor 4.6/47. No clearly-matching TheFork page."
+  },
+  {
+    "name": "Velho Lídia",
+    "found": true,
+    "google": null,
+    "tripadvisor": null,
+    "opentable": null,
+    "thefork": null,
+    "editorial": {},
+    "confidence": "low",
+    "sources": [
+      "https://noticias.mun-setubal.pt/turismo/sardinha-e-rainha-em-semana-gastronomica/"
+    ],
+    "notes": "Restaurante Velho Lídia confirmed to exist in Setúbal (appears in local gastronomy-week restaurant lists), but no numeric rating found on Google/TripAdvisor/TheFork."
+  },
+  {
+    "name": "Genoma Sushi",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 4.8, "count": 24},
+    "opentable": null,
+    "thefork": {"score": 9.5, "count": 2494},
+    "editorial": {},
+    "confidence": "high",
+    "sources": [
+      "https://www.thefork.pt/restaurante/genoma-nikkei-r714980",
+      "https://www.tripadvisor.com/Restaurant_Review-g7744165-d23863070-Reviews-Genoma_Sushi-Sao_Domingos_de_Rana_Lisbon_District_Central_Portugal.html"
+    ],
+    "notes": "Genoma Nikkei, São Domingos de Rana (Cascais). TheFork 9.5/~2494; TripAdvisor 4.8/24. No reliable Google figure found."
+  },
+  {
+    "name": "3 Marmelos",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 4.6, "count": 67},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {"pressMentions": 1},
+    "confidence": "medium",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurants-g189106-Evora_Evora_District_Alentejo.html",
+      "https://expresso.pt/boa-cama-boa-mesa/iniciativas-e-produtos/2026-02-20-combinacoes-inesperadas-no-centro-de-evora-86c18d86"
+    ],
+    "notes": "Três Marmelos, Évora centre. TripAdvisor 4.6/67. Google figures conflicted across mirrors (5.0 with both 293 and 11 reviews), so left null. Expresso Boa Cama Boa Mesa feature."
+  },
+  {
+    "name": "Taberna Lura",
+    "found": true,
+    "google": null,
+    "tripadvisor": {"score": 4.8, "count": 41},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {"pressMentions": 1},
+    "confidence": "high",
+    "sources": [
+      "https://www.tripadvisor.com/Restaurant_Review-g1719238-d27113660-Reviews-LURA-Baiao_Porto_District_Northern_Portugal.html",
+      "https://expresso.pt/boa-cama-boa-mesa/2025-07-18-em-baiao-a-ementa-e-focada-no-produto-e-na-tradicao-a3f2d11f"
+    ],
+    "notes": "LURA, Baião (Porto district). TripAdvisor 4.8/41 (#8 of 31). Featured by Expresso Boa Cama Boa Mesa. No Google figure found."
+  },
+  {
+    "name": "Tasquinha do Fumo",
+    "found": true,
+    "google": {"score": 4.6, "count": 1571},
+    "tripadvisor": {"score": 4.4, "count": 441},
+    "opentable": null,
+    "thefork": null,
+    "editorial": {"pressMentions": 2},
+    "confidence": "high",
+    "sources": [
+      "https://gastroranking.pt/r/tasquinha-do-fumo_41617/",
+      "https://www.tripadvisor.com/Restaurant_Review-g1719238-d3569876-Reviews-Tasquinha_do_Fumo-Baiao_Porto_District_Northern_Portugal.html",
+      "https://www.nit.pt/comida/restaurantes/os-clientes-ate-sobem-uma-serra-para-comer-cozido-a-portuguesa-nesta-tasca"
+    ],
+    "notes": "Baião (Porto district). Google 4.6/1571 (gastroranking/Google mirror); TripAdvisor 4.4/441 (#7 of 31). Press coverage in NIT and TVI."
+  }
+]
