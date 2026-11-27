@@ -2387,7 +2387,8 @@ export const lisbonSeed: SeedRestaurant[] = [
       "pressMentions": 2
     },
     "latitude": 38.696892,
-    "longitude": -9.420449
+    "longitude": -9.420449,
+    "price_range": "€€€€"
   },
   {
     "name": "Tasquinha da Costa",
@@ -4685,5 +4686,344 @@ export const lisbonSeed: SeedRestaurant[] = [
         "review_count": 39
       }
     ]
+  },
+  {
+    "name": "Courage Bistro",
+    "category": "other",
+    "zone": "Picoas",
+    "city": "Lisbon",
+    "region": "lisbon-city",
+    "country": "Portugal",
+    "ratings": [
+      {
+        "source": "google",
+        "score": 9.6,
+        "max_score": 5
+      }
+    ],
+    "price_range": "€€",
+    "latitude": 38.732689,
+    "longitude": -9.148542
+  },
+  {
+    "name": "Meet by Franguia",
+    "category": "other",
+    "zone": "Massamá",
+    "city": "Queluz",
+    "region": "portugal-other",
+    "country": "Portugal",
+    "ratings": [
+      {
+        "source": "google",
+        "score": 9,
+        "max_score": 5
+      },
+      {
+        "source": "tripadvisor",
+        "score": 8.8,
+        "max_score": 5,
+        "review_count": 77
+      }
+    ],
+    "price_range": "€€",
+    "latitude": 38.7522678,
+    "longitude": -9.2774335
+  },
+  {
+    "name": "Chico Elias",
+    "category": "tasca",
+    "zone": "Tomar",
+    "city": "Tomar",
+    "region": "portugal-other",
+    "country": "Portugal",
+    "ratings": [
+      {
+        "source": "google",
+        "score": 9,
+        "max_score": 5,
+        "review_count": 334
+      },
+      {
+        "source": "tripadvisor",
+        "score": 8.4,
+        "max_score": 5,
+        "review_count": 174
+      }
+    ],
+    "latitude": 39.5953832,
+    "longitude": -8.421456
+  },
+  {
+    "name": "Pigmeu",
+    "category": "other",
+    "zone": "Campo de Ourique",
+    "city": "Lisbon",
+    "region": "lisbon-city",
+    "country": "Portugal",
+    "ratings": [
+      {
+        "source": "google",
+        "score": 9.2,
+        "max_score": 5,
+        "review_count": 1596
+      }
+    ],
+    "latitude": 38.719897,
+    "longitude": -9.1647741,
+    "editorial": {
+      "inMichelinGuide": true
+    },
+    "price_range": "€€€"
+  },
+  {
+    "name": "Vela Latina",
+    "category": "other",
+    "zone": "Belém",
+    "city": "Lisbon",
+    "region": "lisbon-city",
+    "country": "Portugal",
+    "ratings": [],
+    "latitude": 38.6928586,
+    "longitude": -9.2133215,
+    "price_range": "€€€"
+  },
+  {
+    "name": "Holy",
+    "category": "other",
+    "zone": "Baixa",
+    "city": "Porto",
+    "region": "portugal-other",
+    "country": "Portugal",
+    "ratings": [
+      {
+        "source": "google",
+        "score": 9.8,
+        "max_score": 5
+      },
+      {
+        "source": "tripadvisor",
+        "score": 9.6,
+        "max_score": 5,
+        "review_count": 219
+      }
+    ],
+    "price_range": "€€",
+    "latitude": 41.147861,
+    "longitude": -8.612021
+  },
+  {
+    "name": "Delícia de Moscavide",
+    "category": "marisqueira",
+    "zone": "Moscavide",
+    "city": "Moscavide",
+    "region": "portugal-other",
+    "country": "Portugal",
+    "ratings": [
+      {
+        "source": "google",
+        "score": 9,
+        "max_score": 5
+      },
+      {
+        "source": "tripadvisor",
+        "score": 8,
+        "max_score": 5,
+        "review_count": 37
+      }
+    ],
+    "price_range": "€€",
+    "latitude": 38.776685,
+    "longitude": -9.102423
+  },
+  {
+    "name": "Retrogusto 84",
+    "category": "other",
+    "zone": "Anjos",
+    "city": "Lisbon",
+    "region": "lisbon-city",
+    "country": "Portugal",
+    "ratings": [
+      {
+        "source": "google",
+        "score": 9.4,
+        "max_score": 5
+      }
+    ],
+    "price_range": "€€",
+    "latitude": 38.723981,
+    "longitude": -9.133059
+  },
+  {
+    "name": "Rugo Pasta Fresca",
+    "category": "other",
+    "zone": "Alvalade",
+    "city": "Lisbon",
+    "region": "lisbon-city",
+    "country": "Portugal",
+    "ratings": [
+      {
+        "source": "thefork",
+        "score": 8.8,
+        "max_score": 10,
+        "review_count": 26
+      }
+    ],
+    "price_range": "€€",
+    "latitude": 38.7502,
+    "longitude": -9.1373
+  },
+  {
+    "name": "Lupita Pizzaria",
+    "category": "other",
+    "zone": "Alvalade",
+    "city": "Lisbon",
+    "region": "lisbon-city",
+    "country": "Portugal",
+    "ratings": [
+      {
+        "source": "google",
+        "score": 8.8,
+        "max_score": 5,
+        "review_count": 293
+      }
+    ],
+    "price_range": "€€",
+    "latitude": 38.7538658,
+    "longitude": -9.1411036
+  },
+  {
+    "name": "Hink's Deli",
+    "category": "other",
+    "zone": "Campo de Ourique",
+    "city": "Lisbon",
+    "region": "lisbon-city",
+    "country": "Portugal",
+    "ratings": [],
+    "price_range": "€€",
+    "latitude": 38.7177842,
+    "longitude": -9.1623734
+  },
+  {
+    "name": "Casa das Enguias",
+    "category": "tasca",
+    "zone": "Sarilhos Grandes",
+    "city": "Montijo",
+    "region": "portugal-other",
+    "country": "Portugal",
+    "ratings": [],
+    "latitude": 38.6841802,
+    "longitude": -8.9527497,
+    "price_range": "€€"
+  },
+  {
+    "name": "Asaki",
+    "category": "other",
+    "zone": "Carnaxide",
+    "city": "Carnaxide",
+    "region": "portugal-other",
+    "country": "Portugal",
+    "ratings": [],
+    "latitude": 38.725531,
+    "longitude": -9.246316
+  },
+  {
+    "name": "Takumi Concept Sushi",
+    "category": "other",
+    "zone": "Cascais",
+    "city": "Cascais",
+    "region": "portugal-other",
+    "country": "Portugal",
+    "ratings": [
+      {
+        "source": "tripadvisor",
+        "score": 10,
+        "max_score": 5,
+        "review_count": 2
+      },
+      {
+        "source": "thefork",
+        "score": 9.4,
+        "max_score": 10
+      }
+    ],
+    "price_range": "€€",
+    "latitude": 38.6977649,
+    "longitude": -9.4206709
+  },
+  {
+    "name": "Izakaya",
+    "category": "other",
+    "zone": "Cascais",
+    "city": "Cascais",
+    "region": "portugal-other",
+    "country": "Portugal",
+    "ratings": [],
+    "latitude": 38.6979305,
+    "longitude": -9.4219182,
+    "editorial": {
+      "inMichelinGuide": true
+    },
+    "price_range": "€€€"
+  },
+  {
+    "name": "Confraria Sushi",
+    "category": "other",
+    "zone": "Cascais",
+    "city": "Cascais",
+    "region": "portugal-other",
+    "country": "Portugal",
+    "ratings": [],
+    "latitude": 38.6950344,
+    "longitude": -9.4204822,
+    "price_range": "€€"
+  },
+  {
+    "name": "Sushi Toro",
+    "category": "other",
+    "zone": "Estoril",
+    "city": "Estoril",
+    "region": "portugal-other",
+    "country": "Portugal",
+    "ratings": [
+      {
+        "source": "tripadvisor",
+        "score": 9.8,
+        "max_score": 5,
+        "review_count": 79
+      }
+    ],
+    "latitude": 38.7060581,
+    "longitude": -9.3989579,
+    "price_range": "€€"
+  },
+  {
+    "name": "Saiko",
+    "category": "other",
+    "zone": "Estoril",
+    "city": "Estoril",
+    "region": "portugal-other",
+    "country": "Portugal",
+    "ratings": [],
+    "latitude": 38.7051936,
+    "longitude": -9.3972133,
+    "price_range": "€€€"
+  },
+  {
+    "name": "Garrincha",
+    "category": "other",
+    "zone": "Penha de França",
+    "city": "Lisbon",
+    "region": "lisbon-city",
+    "country": "Portugal",
+    "ratings": [
+      {
+        "source": "tripadvisor",
+        "score": 8.2,
+        "max_score": 5,
+        "review_count": 30
+      }
+    ],
+    "latitude": 38.7324313,
+    "longitude": -9.1309466
   }
 ];
