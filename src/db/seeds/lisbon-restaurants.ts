@@ -5025,5 +5025,60 @@ export const lisbonSeed: SeedRestaurant[] = [
     ],
     "latitude": 38.7324313,
     "longitude": -9.1309466
+  },
+  {
+    "name": "Sushissimo",
+    "category": "other",
+    "zone": "Cascais",
+    "city": "Cascais",
+    "region": "portugal-other",
+    "country": "Portugal",
+    "ratings": [],
+    "latitude": 38.698617,
+    "longitude": -9.421369
+  },
+  {
+    "name": "Fuji Guia",
+    "category": "other",
+    "zone": "Cascais",
+    "city": "Cascais",
+    "region": "portugal-other",
+    "country": "Portugal",
+    "ratings": [],
+    "latitude": 38.696873,
+    "longitude": -9.440133
+  },
+  {
+    "name": "Sushi del Mar",
+    "category": "other",
+    "zone": "Cascais",
+    "city": "Cascais",
+    "region": "portugal-other",
+    "country": "Portugal",
+    "ratings": [],
+    "latitude": 38.702337,
+    "longitude": -9.42161
+  },
+  {
+    "name": "Sushi em tua casa?",
+    "category": "other",
+    "zone": "Alcabideche",
+    "city": "Alcabideche",
+    "region": "portugal-other",
+    "country": "Portugal",
+    "ratings": [],
+    "latitude": 38.73084,
+    "longitude": -9.40883
+  },
+  {
+    "name": "Yakuza by Olivier",
+    "category": "other",
+    "zone": "Quinta da Marinha",
+    "city": "Cascais",
+    "region": "portugal-other",
+    "country": "Portugal",
+    "ratings": [],
+    "latitude": 38.7101349,
+    "longitude": -9.4606655
   }
 ];
